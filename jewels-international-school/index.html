@@ -1,329 +1,110 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jewels International School — Kinshasa</title>
-<meta name="description" content="Jewels International School of Kinshasa : continuum IB complet (EYP, PYP, MYP, DP), campus à Ngaliema. Admissions ouvertes.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jewels International School | École du Baccalauréat International à Ngaliema</title>
+<meta name="description" content="Inscrivez-vous sans vous déplacer."><meta name="theme-color" content="#1F4E79">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --ink:#15231C; --ink-soft:#3D4A43; --mute:#7C8781;
-  --cream:#F7F4ED; --cream-2:#EFEAE0; --line:rgba(21,35,28,.13);
-  --green:#1F4A38; --gold:#A8874C;
-}
-html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font-family:Inter,-apple-system,sans-serif;font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;line-height:1.14;letter-spacing:-.01em}
-a{color:inherit;text-decoration:none}
-.eyebrow{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:500}
-
-header{position:sticky;top:0;z-index:50;background:rgba(247,244,237,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.brand{display:flex;align-items:center;gap:12px}
-.mark{width:38px;height:38px;border:1px solid var(--green);border-radius:50%;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-size:19px;color:var(--green)}
-.brand b{display:block;font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;letter-spacing:.01em;line-height:1.1}
-.brand span{display:block;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-top:3px}
-.menu{display:flex;align-items:center;gap:30px;font-size:13px;color:var(--ink-soft)}
-.menu a:hover{color:var(--green)}
-.btn{display:inline-flex;align-items:center;gap:9px;background:var(--green);color:#fff;padding:13px 24px;border-radius:2px;font-size:13px;font-weight:500;letter-spacing:.02em;border:1px solid var(--green);transition:.25s}
-.btn:hover{background:#163A2B}
-.btn.ghost{background:transparent;color:var(--green)}
-.btn.ghost:hover{background:rgba(31,74,56,.07)}
-
-.hero{padding:96px 0 88px;position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:
-  radial-gradient(900px 420px at 88% 8%,rgba(168,135,76,.10),transparent 65%),
-  radial-gradient(700px 380px at 6% 92%,rgba(31,74,56,.07),transparent 60%);pointer-events:none}
-.hero .wrap{position:relative}
-.hero h1{font-size:clamp(42px,6vw,74px);max-width:15ch;margin:22px 0 0}
-.hero h1 em{font-style:italic;color:var(--green)}
-.hero p.lead{max-width:56ch;margin-top:24px;font-size:16.5px;color:var(--ink-soft)}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-.rule{height:1px;background:var(--line);margin-top:64px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-top:28px}
-.stat b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:500;color:var(--green);line-height:1}
-.stat span{display:block;font-size:12px;color:var(--mute);margin-top:8px;letter-spacing:.02em}
-
-section{padding:88px 0}
-.sec-head{max-width:60ch;margin-bottom:48px}
-.sec-head h2{font-size:clamp(30px,3.6vw,44px);margin-top:14px}
-.sec-head p{margin-top:16px;color:var(--ink-soft);font-size:15.5px}
-
-.prog{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.pcard{background:var(--cream);padding:32px 26px 34px;transition:.3s}
-.pcard:hover{background:var(--cream-2)}
-.pcard small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.pcard h3{font-size:25px;margin:14px 0 6px}
-.pcard .age{font-size:11.5px;color:var(--mute);letter-spacing:.04em}
-.pcard p{font-size:13.5px;color:var(--ink-soft);margin-top:14px}
-
-.split{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:start}
-.steps{counter-reset:s;margin-top:8px}
-.step{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
-.step:before{content:"0" counter(s);font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold);padding-top:2px}
-.step h3{font-size:21px;margin-bottom:6px}
-.step p{font-size:13.5px;color:var(--ink-soft)}
-
-.form-box{background:#fff;border:1px solid var(--line);padding:34px 30px;border-radius:3px;box-shadow:0 24px 60px -40px rgba(21,35,28,.35)}
-.form-box h3{font-size:26px}
-.form-box>p{font-size:12.5px;color:var(--mute);margin:8px 0 22px}
-label{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:7px}
-input,select,textarea{width:100%;font-family:Inter,sans-serif;font-size:14px;font-weight:300;color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:2px;padding:12px 13px;outline:none;transition:.2s}
-input:focus,select:focus,textarea:focus{border-color:var(--green);background:#fff}
-textarea{resize:vertical;min-height:78px}
-.field{margin-bottom:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.form-box button{width:100%;margin-top:6px;cursor:pointer;font-family:Inter,sans-serif}
-.rep{display:none;margin-top:16px;font-size:13px;line-height:1.65;color:var(--ink-soft);background:var(--cream-2);padding:14px 16px;border-left:2px solid var(--green)}
-.rep.on{display:block}
-.rep a{color:var(--green);font-weight:500;border-bottom:1px solid var(--green)}
-
-.quote{background:var(--green);color:#EFEADF}
-.quote .wrap{padding:0 28px}
-.quote blockquote{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,36px);line-height:1.35;font-weight:400;max-width:34ch}
-.quote cite{display:block;margin-top:26px;font-family:Inter,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-style:normal;color:#BFCDBF}
-
-.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;padding-top:8px}
-.contact h3{font-size:19px;margin-bottom:10px}
-.contact p,.contact a{font-size:13.5px;color:var(--ink-soft);line-height:1.9}
-.contact a:hover{color:var(--green)}
-
-footer{border-top:1px solid var(--line);padding:34px 0 40px;background:var(--cream-2)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center;font-size:12px;color:var(--mute)}
-footer b{font-weight:500;color:var(--ink-soft)}
-footer a.yuu{color:var(--green);border-bottom:1px solid rgba(31,74,56,.4);padding-bottom:1px}
-
-@media(max-width:900px){
-  .split{grid-template-columns:1fr;gap:38px}
-  .contact{grid-template-columns:1fr}
-  .stats{grid-template-columns:1fr 1fr;gap:26px}
-  .menu{display:none}
-  section{padding:64px 0}
-  .hero{padding:64px 0 56px}
-}
-</style>
-</head>
-<body>
-
-<header>
-  <div class="wrap nav">
-    <div class="brand">
-      <div class="mark">J</div>
-      <div>
-        <b>Jewels International</b>
-        <span>School of Kinshasa</span>
-      </div>
-    </div>
-    <nav class="menu">
-      <a href="#programmes">Programmes</a>
-      <a href="#admissions">Admissions</a>
-      <a href="#ecole">L'école</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <a class="btn" href="#admissions">Demander une visite</a>
-  </div>
-</header>
-
-<div class="hero">
-  <div class="wrap">
-    <p class="eyebrow">IB World School · Ngaliema, Kinshasa</p>
-    <h1>Un parcours <em>continu</em>, de la petite enfance au diplôme.</h1>
-    <p class="lead">Jewels International School accompagne chaque élève à travers les quatre programmes du Baccalauréat International. Un campus à taille humaine, des enseignants venus du monde entier, et une exigence simple : que chaque enfant apprenne à penser par lui-même.</p>
-    <div class="actions">
-      <a class="btn" href="#admissions">Réserver une visite du campus</a>
-      <a class="btn ghost" href="#programmes">Découvrir les programmes</a>
-    </div>
-    <div class="rule"></div>
-    <div class="stats">
-      <div class="stat"><b>4</b><span>Programmes IB (EYP → DP)</span></div>
-      <div class="stat"><b>800+</b><span>Élèves sur le campus</span></div>
-      <div class="stat"><b>20+</b><span>Nationalités représentées</span></div>
-      <div class="stat"><b>FR / EN</b><span>Enseignement bilingue</span></div>
-    </div>
-  </div>
-</div>
-
-<section id="programmes">
-  <div class="wrap">
-    <div class="sec-head">
-      <p class="eyebrow">Les programmes</p>
-      <h2>Une seule école, un seul fil conducteur.</h2>
-      <p>Le continuum IB évite les ruptures : l'élève progresse dans la même philosophie d'apprentissage, de l'école maternelle jusqu'aux portes de l'université.</p>
-    </div>
-    <div class="prog">
-      <div class="pcard">
-        <small>EYP</small>
-        <h3>Petite enfance</h3>
-        <div class="age">Apprendre par le jeu</div>
-        <p>Un cadre bilingue et bienveillant où la curiosité, le langage et le geste se construisent en confiance.</p>
-      </div>
-      <div class="pcard">
-        <small>PYP</small>
-        <h3>Primaire</h3>
-        <div class="age">Comprendre le monde</div>
-        <p>Des projets interdisciplinaires, la lecture, les sciences et les arts, avec une place réelle donnée à l'expression.</p>
-      </div>
-      <div class="pcard">
-        <small>MYP</small>
-        <h3>Collège</h3>
-        <div class="age">Structurer sa pensée</div>
-        <p>Rigueur académique, méthode de travail, langues et ouverture internationale, sans perdre le goût d'apprendre.</p>
-      </div>
-      <div class="pcard">
-        <small>DP</small>
-        <h3>Diplôme</h3>
-        <div class="age">Viser l'université</div>
-        <p>Le diplôme du Baccalauréat International, reconnu par les universités du monde entier, préparé sérieusement.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="admissions" style="background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-  <div class="wrap split">
-    <div>
-      <p class="eyebrow">Admissions 2026 – 2027</p>
-      <h2 style="font-size:clamp(30px,3.4vw,42px);margin-top:14px">Quatre étapes, sans dossier perdu.</h2>
-      <div class="steps">
-        <div class="step">
-          <div><h3>Prendre contact</h3><p>Un message suffit. Le service des admissions vous rappelle pour cerner le niveau et la date d'entrée souhaités.</p></div>
-        </div>
-        <div class="step">
-          <div><h3>Visiter le campus</h3><p>Vous rencontrez un membre de la direction, vous visitez les classes, la bibliothèque et le laboratoire.</p></div>
-        </div>
-        <div class="step">
-          <div><h3>Déposer le dossier</h3><p>Bulletins des deux dernières années, pièce d'identité de l'élève, carnet de vaccination.</p></div>
-        </div>
-        <div class="step">
-          <div><h3>Confirmer la place</h3><p>Un entretien de niveau et une rencontre avec l'enseignant référent, puis la place est réservée.</p></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="form-box">
-      <h3>Demander une visite</h3>
-      <p>Réponse du service des admissions, du lundi au vendredi.</p>
-      <form id="f">
-        <div class="field">
-          <label for="nom">Nom du parent</label>
-          <input id="nom" name="nom" placeholder="Nom et prénom" autocomplete="name">
-        </div>
-        <div class="field">
-          <label for="tel">Téléphone / WhatsApp</label>
-          <input id="tel" name="tel" placeholder="+243 …" inputmode="tel" autocomplete="tel">
-        </div>
-        <div class="field two">
-          <div>
-            <label for="niveau">Niveau souhaité</label>
-            <select id="niveau" name="niveau">
-              <option>Petite enfance (EYP)</option>
-              <option>Primaire (PYP)</option>
-              <option>Collège (MYP)</option>
-              <option>Diplôme (DP)</option>
-            </select>
-          </div>
-          <div>
-            <label for="rentree">Rentrée</label>
-            <select id="rentree" name="rentree">
-              <option>2026 – 2027</option>
-              <option>Janvier 2027</option>
-              <option>2027 – 2028</option>
-            </select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="msg">Votre question (facultatif)</label>
-          <textarea id="msg" name="msg" placeholder="Précisez le niveau actuel de l'enfant, la langue, la date d'arrivée à Kinshasa…"></textarea>
-        </div>
-        <button class="btn" type="submit">Envoyer la demande</button>
-        <div class="rep" id="rep"></div>
-      </form>
-    </div>
-  </div>
-</section>
-
-<section class="quote">
-  <div class="wrap">
-    <blockquote>« Garantir à chaque élève un enseignement de qualité supérieure, dans un environnement convivial, sûr et culturellement riche. »</blockquote>
-    <cite>Énoncé de mission · Jewels International School</cite>
-  </div>
-</section>
-
-<section id="ecole">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:34px">
-      <p class="eyebrow">L'école</p>
-      <h2>Un campus calme, au cœur de Ngaliema.</h2>
-      <p>Classes climatisées, bibliothèque, salle d'informatique, laboratoire de sciences, salle d'arts, cantine privée et espace de pleine conscience. Les élèves y passent leurs journées dans un cadre qui donne envie de rester.</p>
-    </div>
-    <div class="prog" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-      <div class="pcard"><small>Campus</small><h3>6705, av. de l'O.U.A.</h3><p>Ngaliema, Kinshasa. Accès direct depuis le boulevard.</p></div>
-      <div class="pcard"><small>Langues</small><h3>Bilingue</h3><p>Enseignement en anglais et en français, du primaire au diplôme.</p></div>
-      <div class="pcard"><small>Vie scolaire</small><h3>Activités</h3><p>Activités parascolaires et programmes de grandes vacances.</p></div>
-      <div class="pcard"><small>Accueil</small><h3>Familles expatriées</h3><p>Un suivi particulier pour les arrivées en cours d'année.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="contact" style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head" style="margin-bottom:30px">
-      <p class="eyebrow">Nous joindre</p>
-      <h2 style="font-size:36px">Le service des admissions.</h2>
-    </div>
-    <div class="contact">
-      <div>
-        <h3>Adresse</h3>
-        <p>6705, avenue de l'O.U.A.<br>Commune de Ngaliema<br>Kinshasa, RDC</p>
-      </div>
-      <div>
-        <h3>Téléphone</h3>
-        <p><a href="tel:+243818888839">+243 81 888 88 39</a><br><a href="tel:+243826239510">+243 82 623 95 10</a></p>
-      </div>
-      <div>
-        <h3>Écrire</h3>
-        <p><a href="mailto:info@jiskdrc.com">info@jiskdrc.com</a><br>Du lundi au vendredi</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <span><b>Jewels International School</b> · Ngaliema, Kinshasa</span>
-    <span>Maquette réalisée par <a class="yuu" href="https://wa.me/243977555768" target="_blank" rel="noopener">Inspire by YuuStore</a></span>
-  </div>
-</footer>
-
+:root{--ac:#1F4E79;--tac:#1F4E79;--sur:#FFFFFF;--ink:#16130F;--mut:#5B544A;--bg:#FBF8F3;--car:#FFFFFF;--fil:#E4DDD0;--r:10px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15;margin:0;font-weight:700}
+a{color:inherit}.sr{position:absolute;left:-9999px;top:0;min-height:44px;min-width:44px;padding:12px 16px;background:#fff;color:#000;z-index:99}.sr:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--fil)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.marque{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}.marque b{font:700 18px/1.1 'Cormorant Garamond',serif}
+.logo{border-radius:8px;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:var(--r);background:var(--ac);color:var(--sur);font:600 16px/1 Inter,sans-serif;border:0;text-decoration:none;cursor:pointer}
+.btn.sec{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:active{transform:translateY(1px)}
+.hero{padding:44px 0 36px}.hero .meta{color:var(--mut);margin:0 0 14px;font-size:15px;letter-spacing:.02em}
+.hero h1{font-size:clamp(30px,7vw,54px);max-width:16ch}.hero p.acc{font-size:18px;color:var(--mut);max-width:48ch;margin:16px 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.atouts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.atouts li{padding:14px 16px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r);font-size:15px;border-left:4px solid var(--ac)}
+section{padding:36px 0;border-top:1px solid var(--fil)}section>.wrap>h2{font-size:clamp(24px,5vw,34px);margin-bottom:6px}
+.sous{color:var(--mut);margin:0 0 22px;max-width:58ch}.note-prix{font-size:14px;color:var(--mut);margin:-12px 0 20px;padding:8px 12px;border-left:3px solid var(--ac);background:var(--car)}
+.outil{display:grid;gap:22px}@media(min-width:860px){.outil{grid-template-columns:1.1fr .9fr;align-items:start}}
+.arts{list-style:none;margin:0;padding:0;border:1px solid var(--fil);border-radius:var(--r);background:var(--car);overflow:hidden}
+.art{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t p" "q q";gap:6px 14px;padding:14px 16px;border-bottom:1px solid var(--fil);align-items:center}
+.art:last-child{border-bottom:0}.art-t{grid-area:t;display:flex;flex-direction:column}.art-t strong{font-weight:600}.art-t span{color:var(--mut);font-size:14px}
+.art-p{grid-area:p;font-weight:600;white-space:nowrap}.qte{grid-area:q;display:flex;align-items:center;gap:6px;justify-self:start}
+@media(min-width:560px){.art{grid-template-columns:1fr auto auto;grid-template-areas:"t p q"}}
+.qte button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font:600 22px/1 Inter;cursor:pointer;color:var(--ink)}
+.qte output{min-width:34px;text-align:center;font-weight:600;font-size:17px}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px;margin-top:12px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r)}
+.total b{font:700 26px/1 'Cormorant Garamond',serif;color:var(--tac)}
+.radios{display:grid;gap:10px}.radio{display:grid;grid-template-columns:auto auto 1fr auto;gap:12px;align-items:center;padding:14px 16px;background:var(--car);border:1.5px solid var(--fil);border-radius:var(--r);cursor:pointer;min-height:56px}
+.radio:has(input:checked){border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+.radio input{width:28px;height:28px;accent-color:var(--ac);margin:0}.vig{width:72px;height:72px;object-fit:cover;border-radius:8px;display:block}.radio:not(:has(.vig)){grid-template-columns:auto 1fr auto}.heroimg{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:14px;margin-top:26px;display:block}.radio em{display:block;font-style:normal;color:var(--mut);font-size:14px}.radio b{white-space:nowrap}
+form.fiche{background:var(--car);border:1px solid var(--fil);border-radius:14px;padding:20px;display:grid;gap:14px}
+form.fiche h3{font-size:22px}form.fiche label{display:grid;gap:6px;font-weight:500;font-size:15px}
+form.fiche input:not([type=checkbox]):not([type=radio]),form.fiche select{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #B9B0A0;border-radius:8px;font:400 16px/1.2 Inter;background:#fff;color:var(--ink)}
+.chk{display:flex!important;grid-template-columns:none!important;align-items:center;gap:12px;min-height:48px}.chk input{width:28px;height:28px;accent-color:var(--ac);margin:0}
+.err{color:#A3261B;font-size:14px;min-height:0;margin:0}
+.ok{background:#EAF5EE;border:1px solid #8CC5A0;color:#14502B;padding:14px;border-radius:8px;display:none}
+.ok.on{display:block}
+.apropos{display:grid;gap:8px;color:var(--mut)}
+footer{border-top:1px solid var(--fil);padding:26px 0 90px;color:var(--mut);font-size:14px}
+footer .ys{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:var(--ink);font-weight:600}
+.flot{position:fixed;left:12px;right:12px;bottom:12px;z-index:30}@media(min-width:860px){.flot{display:none}}
+.flot .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<a class="sr" href="#outil">Aller à l'outil</a>
+<header class="top"><div class="wrap bar"><a class="marque" href="#" onclick="scrollTo({top:0});return false"><b>Jewels International School</b></a>
+<a class="btn" href="#outil" data-action="aller-outil">Inscription</a></div></header>
+<main>
+<div class="wrap hero"><p class="meta">École du Baccalauréat International · Ngaliema</p>
+<h1>Inscrivez-vous sans vous déplacer.</h1><p class="acc">Renseignez l&#x27;élève et la classe visée: le secrétariat vous rappelle pour finaliser le dossier.</p>
+<div class="cta"><a class="btn" href="#outil" data-action="aller-outil">Pré-inscription en ligne</a>
+<a class="btn sec" href="https://wa.me/243818888839?text=Bonjour,%20je%20vous%20écris%20depuis%20votre%20site." data-wa-direct>Écrire sur WhatsApp</a></div><ul class="atouts"><li>Dossier envoyé en 2 minutes</li><li>Rappel du secrétariat</li><li>Visite de l&#x27;établissement possible</li></ul></div>
+<section id="outil"><div class="wrap"><h2>Pré-inscription en ligne</h2><p class="sous">Renseignez l&#x27;élève et la classe visée. Le secrétariat vous rappelle pour finaliser le dossier.</p>
+<div class="outil"><div><ul class="arts"><li class="art simple"><div class="art-t"><strong>Petite enfance (EYP)</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Primaire (PYP)</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Collège (MYP)</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Diplôme (DP)</strong><span></span></div><div class="art-p"></div></li></ul></div>
+<form class="fiche" data-outil="rdv" novalidate><h3>Vos informations</h3><label>Nom du parent ou tuteur<input type="text" name="parent" autocomplete="name" required></label><label>Téléphone<input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label><label>Nom et prénom de l&#x27;élève<input type="text" name="eleve"  required></label><label>Date de naissance<input type="date" name="naissance"  required></label><label>Classe visée<select name="service" required><option value="">Choisir…</option><option>Petite enfance (EYP)</option><option>Primaire (PYP)</option><option>Collège (MYP)</option><option>Diplôme (DP)</option></select></label><p class="err" role="alert" id="err"></p>
+<button class="btn" type="submit">Envoyer la pré-inscription</button><a data-wa href="#" hidden>Ouvrir WhatsApp</a>
+<p class="ok" id="ok">Demande prête. Si WhatsApp ne s'ouvre pas, appuyez sur le bouton ci-dessous.</p></form></div></div></section>
+<section><div class="wrap apropos"><h2>Nous trouver</h2><p>Kinshasa, Ngaliema</p><p class="meta">Secrétariat: horaires à confirmer</p><p><a href="tel:+243818888839" style="font-weight:600">+243 818 888 839</a></p></div></section>
+</main>
+<footer><div class="wrap">© Jewels International School · Maquette de démonstration<br><a class="ys" href="https://wa.me/243977555768">Inspire by YuuStore</a></div></footer>
+<div class="flot"><a class="btn" href="#outil" data-action="aller-outil">Pré-inscription en ligne</a></div>
 <script>
-  const f = document.getElementById('f');
-  f.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const nom = f.nom.value.trim();
-    const tel = f.tel.value.trim();
-    const rep = document.getElementById('rep');
-    if (nom.length < 2 || tel.replace(/\D/g, '').length < 8) {
-      rep.className = 'rep on';
-      rep.innerHTML = '<strong>Il manque un nom ou un numéro valide.</strong> Sans cela, le service des admissions ne peut pas vous rappeler.';
-      return;
-    }
-    const texte = "Demande de visite - Jewels International School%0A"
-      + "Parent : " + encodeURIComponent(nom) + "%0A"
-      + "Telephone : " + encodeURIComponent(tel) + "%0A"
-      + "Niveau : " + encodeURIComponent(f.niveau.value) + "%0A"
-      + "Rentree : " + encodeURIComponent(f.rentree.value) + "%0A"
-      + "Question : " + encodeURIComponent(f.msg.value || "-");
-    rep.className = 'rep on';
-    rep.innerHTML = '<strong>Demande prête, ' + nom.split(' ')[0] + '.</strong><br>'
-      + 'Sur la version en ligne, elle arrive directement au service des admissions, avec un rappel programmé. '
-      + 'Dans cette maquette, elle part par WhatsApp.<br><br>'
-      + '<a target="_blank" rel="noopener" href="https://wa.me/243818888839?text=' + texte + '">Envoyer au service des admissions →</a>';
-  });
-</script>
-</body>
-</html>
+(function(){
+ var TEL="243818888839",ENTETE="Pré-inscription",NOM="Jewels International School",KIND="rdv",PANIER=false;
+ var form=document.querySelector('form.fiche'),err=document.getElementById('err'),ok=document.getElementById('ok'),tot=document.getElementById('tot'),lien=form.querySelector('a[data-wa]');
+ var fmt=function(n){return (Math.round(n*100)/100).toLocaleString('fr-FR')+' $'};
+ // --- panier ---
+ var arts=[].slice.call(document.querySelectorAll('.art[data-id]'));
+ function total(){var t=0;arts.forEach(function(a){t+=(+a.dataset.prix)*(+a.querySelector('output').textContent)});if(tot)tot.textContent=fmt(t);return t}
+ arts.forEach(function(a){a.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var o=a.querySelector('output'),v=Math.max(0,Math.min(20,(+o.textContent)+(+b.dataset.d)));o.textContent=v;total()})})});
+ // --- séjour / devis ---
+ function recalc(){
+  var r=form.ownerDocument.querySelector('.radio input:checked');if(!r||!tot)return 0;var p=+r.dataset.prix||0;
+  if(KIND==='sejour'){var a=form.elements.arrivee.value,d=form.elements.depart.value;if(a&&d){var n=Math.round((new Date(d)-new Date(a))/864e5);if(n>0){document.getElementById('nuits').textContent=n+' nuit'+(n>1?'s':'');tot.textContent=fmt(n*p);return n*p}document.getElementById('nuits').textContent='Le départ doit suivre l\'arrivée';tot.textContent='0 $'}return 0}
+  if(KIND==='devis'){var inv=+form.elements.invites.value||0;document.getElementById('nuits').textContent='Estimation pour '+inv+' invités';tot.textContent=fmt(inv*p);return inv*p}return 0}
+ document.querySelectorAll('.radio input,form.fiche input').forEach(function(i){i.addEventListener('input',recalc);i.addEventListener('change',recalc)});recalc();
+ var auj=new Date().toISOString().slice(0,10);[].forEach.call(form.querySelectorAll('input[type=date]'),function(d){if(d.name==='naissance')d.max=auj;else d.min=auj});
+ // --- envoi: message structuré ---
+ form.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
+  var manque=[].filter.call(form.querySelectorAll('[required]'),function(c){return !String(c.value).trim()});
+  if(manque.length){err.textContent='Merci de remplir : '+manque.map(function(c){return (c.closest('label')||{textContent:c.name}).childNodes[0].textContent.trim()}).join(', ');manque[0].focus();return}
+  if(KIND==='sejour'){var A=form.elements.arrivee.value,D=form.elements.depart.value;if(A&&D&&new Date(D)<=new Date(A)){err.textContent='Le départ doit être après l\'arrivée.';form.elements.depart.focus();return}}
+  var horsPlage=[].filter.call(form.querySelectorAll('input[type=date]'),function(d){return d.value&&((d.min&&d.value<d.min)||(d.max&&d.value>d.max))});
+  if(horsPlage.length){err.textContent=horsPlage[0].name==='naissance'?'La date de naissance ne peut pas être dans le futur.':'Choisissez une date à partir d\'aujourd\'hui.';horsPlage[0].focus();return}
+  var tel=form.elements.tel;if(tel&&!/^\+?[0-9 ]{9,15}$/.test(tel.value.trim())){err.textContent='Numéro de téléphone invalide.';tel.focus();return}
+  var L=['*'+ENTETE+'* ('+NOM+')'];
+  if(PANIER){var n=0;arts.forEach(function(a){var q=+a.querySelector('output').textContent;if(q){L.push('• '+q+' x '+a.dataset.nom+(+a.dataset.prix?' ('+fmt(q*a.dataset.prix)+')':''));n++}});
+   if(!n){err.textContent='Ajoutez au moins un article avec le bouton +.';return}if(+total())L.push('Total estimé : '+fmt(total()))}
+  var rd=document.querySelector('.radio input:checked');if(rd)L.push((KIND==='sejour'?'Chambre':'Formule')+' : '+rd.value);
+  if((KIND==='sejour'||KIND==='devis')&&tot)L.push('Estimation : '+tot.textContent);
+  [].forEach.call(form.elements,function(c){if(!c.name||c.type==='radio'||c.type==='submit'||c.type==='button')return;var v=c.type==='checkbox'?(c.checked?'Oui':''):String(c.value).trim();if(!v)return;var lb=c.closest('label'),nom=c.name;if(lb){var sp=lb.querySelector('span');nom=(sp?sp.textContent:lb.childNodes[0].textContent).trim()||c.name}L.push(nom+' : '+v)});
+  var url='https://wa.me/'+TEL+'?text='+encodeURIComponent(L.join('\n'));
+  lien.href=url;lien.hidden=false;lien.className='btn';lien.textContent='Ouvrir WhatsApp avec ma demande';ok.classList.add('on');
+  try{window.open(url,'_blank','noopener')}catch(x){}
+ });
+ [].forEach.call(document.querySelectorAll('[data-action=aller-outil]'),function(a){a.addEventListener('click',function(){setTimeout(function(){var f=form.querySelector('input,select');if(f&&innerWidth>860)f.focus()},400)})});
+})();
+</script></body></html>

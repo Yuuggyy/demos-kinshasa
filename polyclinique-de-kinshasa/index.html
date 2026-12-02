@@ -1,494 +1,110 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Polyclinique de Kinshasa: soins, imagerie et laboratoire à la Gombe</title>
-<meta name="description" content="La Polyclinique de Kinshasa, fondée en 1961, au 34 avenue des Flamboyants, Gombe. Consultations, imagerie médicale, laboratoire, hôpital de jour et examens médicaux pour visa USA.">
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Polyclinique de Kinshasa | Soins, imagerie et laboratoire à Gombe</title>
+<meta name="description" content="Se faire soigner sans attendre au téléphone."><meta name="theme-color" content="#2A6F5F">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --encre:#12211F;
-    --vert:#0E3B36;
-    --vert-clair:#1C5A52;
-    --sauge:#7FA398;
-    --sable:#F7F4ED;
-    --sable-2:#EFEAE0;
-    --ligne:rgba(18,33,31,.12);
-    --gris:#5C6B67;
-    --or:#B08D57;
-    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{
-    background:var(--sable);color:var(--encre);font-family:var(--sans);
-    font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;text-decoration:none}
-  img{max-width:100%;display:block}
-
-  /* ---------- entête ---------- */
-  header{
-    position:sticky;top:0;z-index:50;
-    background:rgba(247,244,237,.88);
-    backdrop-filter:saturate(140%) blur(14px);
-    border-bottom:1px solid var(--ligne);
-  }
-  .barre{
-    max-width:1180px;margin:0 auto;padding:14px 24px;
-    display:flex;align-items:center;justify-content:space-between;gap:20px;
-  }
-  .marque{display:flex;align-items:center;gap:12px}
-  .sceau{
-    width:40px;height:40px;border-radius:50%;
-    border:1px solid var(--vert);color:var(--vert);
-    display:grid;place-items:center;flex:none;
-    font-family:var(--serif);font-size:13px;letter-spacing:.02em;
-  }
-  .marque-nom{font-family:var(--serif);font-size:17px;line-height:1.15;letter-spacing:.01em}
-  .marque-nom small{
-    display:block;font-family:var(--sans);font-size:9.5px;
-    letter-spacing:.22em;text-transform:uppercase;color:var(--gris);margin-top:3px;
-  }
-  nav{display:flex;align-items:center;gap:26px}
-  nav a{font-size:13px;color:var(--gris);transition:color .2s}
-  nav a:hover{color:var(--vert)}
-  .btn{
-    display:inline-flex;align-items:center;gap:9px;
-    padding:11px 20px;border-radius:2px;font-size:13px;letter-spacing:.03em;
-    background:var(--vert);color:var(--sable);border:1px solid var(--vert);
-    transition:background .22s,color .22s,border-color .22s;
-  }
-  .btn:hover{background:var(--vert-clair);border-color:var(--vert-clair)}
-  .btn-creux{background:transparent;color:var(--vert)}
-  .btn-creux:hover{background:var(--vert);color:var(--sable)}
-  .burger{display:none;background:none;border:1px solid var(--ligne);border-radius:2px;
-    width:42px;height:38px;color:var(--vert);font-size:16px;cursor:pointer}
-
-  /* ---------- héros ---------- */
-  .heros{
-    max-width:1180px;margin:0 auto;padding:78px 24px 64px;
-    display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;
-  }
-  .etiquette{
-    display:inline-flex;align-items:center;gap:10px;
-    font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--vert-clair);
-    margin-bottom:26px;
-  }
-  .etiquette::before{content:"";width:26px;height:1px;background:var(--or)}
-  h1{
-    font-family:var(--serif);font-weight:400;
-    font-size:clamp(38px,5.1vw,62px);line-height:1.08;letter-spacing:-.015em;
-  }
-  h1 em{font-style:italic;color:var(--vert-clair)}
-  .chapeau{
-    margin-top:24px;max-width:48ch;font-size:16.5px;color:var(--gris);line-height:1.75;
-  }
-  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
-  .chiffres{
-    display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
-    margin-top:46px;padding-top:26px;border-top:1px solid var(--ligne);max-width:520px;
-  }
-  .chiffres b{display:block;font-family:var(--serif);font-size:27px;font-weight:400;line-height:1}
-  .chiffres span{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);margin-top:7px}
-
-  /* visuel du héros : composition sobre */
-  .visuel{position:relative;aspect-ratio:4/5;border-radius:3px;overflow:hidden;
-    background:linear-gradient(160deg,#0E3B36 0%,#174840 45%,#276A5F 100%)}
-  .visuel::after{
-    content:"";position:absolute;inset:0;
-    background:
-      radial-gradient(circle at 74% 22%,rgba(176,141,87,.32),transparent 46%),
-      radial-gradient(circle at 18% 82%,rgba(127,163,152,.24),transparent 52%);
-  }
-  .visuel .cercles{position:absolute;inset:0;opacity:.5}
-  .visuel .cercles span{
-    position:absolute;border:1px solid rgba(247,244,237,.16);border-radius:50%;
-  }
-  .visuel .c1{width:78%;aspect-ratio:1;top:-16%;right:-22%}
-  .visuel .c2{width:52%;aspect-ratio:1;bottom:-12%;left:-14%}
-  .visuel .c3{width:34%;aspect-ratio:1;top:38%;left:26%}
-  .visuel .legende{
-    position:absolute;left:26px;right:26px;bottom:24px;z-index:2;
-    color:rgba(247,244,237,.9);font-size:12.5px;line-height:1.6;
-    border-top:1px solid rgba(247,244,237,.22);padding-top:14px;
-  }
-  .visuel .legende b{font-family:var(--serif);font-weight:400;font-size:15px;display:block;margin-bottom:3px}
-  .visuel .croix{
-    position:absolute;top:24px;left:26px;z-index:2;
-    font-family:var(--serif);font-size:12px;letter-spacing:.22em;
-    text-transform:uppercase;color:rgba(247,244,237,.62);
-  }
-
-  /* ---------- sections ---------- */
-  section{padding:76px 24px}
-  .interieur{max-width:1180px;margin:0 auto}
-  .titre-section{max-width:640px;margin-bottom:46px}
-  .num{
-    font-family:var(--serif);font-size:12px;letter-spacing:.2em;
-    color:var(--or);display:block;margin-bottom:14px;
-  }
-  h2{font-family:var(--serif);font-size:clamp(26px,3.2vw,38px);font-weight:400;line-height:1.2;letter-spacing:-.01em}
-  .titre-section p{margin-top:16px;color:var(--gris);font-size:15.5px}
-
-  .services{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--ligne);
-    border:1px solid var(--ligne)}
-  .service{background:var(--sable);padding:34px 32px;transition:background .25s}
-  .service:hover{background:#FDFCF8}
-  .service h3{font-family:var(--serif);font-size:21px;font-weight:400;margin-bottom:12px;display:flex;align-items:baseline;gap:12px}
-  .service h3 i{font-style:normal;font-family:var(--sans);font-size:10.5px;letter-spacing:.16em;color:var(--sauge)}
-  .service p{font-size:14.5px;color:var(--gris);line-height:1.7}
-  .service ul{list-style:none;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 8px}
-  .service li{
-    font-size:11.5px;letter-spacing:.02em;color:var(--vert-clair);
-    border:1px solid rgba(28,90,82,.22);border-radius:100px;padding:4px 11px;
-  }
-
-  /* visa */
-  .visa{background:var(--vert);color:var(--sable)}
-  .visa .interieur{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .visa h2{color:var(--sable)}
-  .visa p{color:rgba(247,244,237,.76);font-size:15.5px;margin-top:18px;max-width:44ch}
-  .visa .num{color:var(--sauge)}
-  .liste-visa{list-style:none;border-top:1px solid rgba(247,244,237,.2)}
-  .liste-visa li{
-    display:flex;justify-content:space-between;gap:20px;
-    padding:14px 2px;border-bottom:1px solid rgba(247,244,237,.14);font-size:14px;
-  }
-  .liste-visa span{color:rgba(247,244,237,.72)}
-  .liste-visa b{font-weight:400;color:var(--sable);white-space:nowrap}
-
-  /* équipe */
-  .equipe{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 26px}
-  .medecin{padding-top:18px;border-top:1px solid var(--ligne)}
-  .medecin b{display:block;font-family:var(--serif);font-size:18px;font-weight:400;line-height:1.3}
-  .medecin span{display:block;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--vert-clair);margin-top:7px}
-
-  /* infos */
-  .infos{background:var(--sable-2)}
-  .infos .interieur{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-  .bloc-info{background:var(--sable);border:1px solid var(--ligne);padding:32px}
-  .bloc-info h3{font-family:var(--serif);font-size:19px;font-weight:400;margin-bottom:18px}
-  .contact-ligne{display:flex;justify-content:space-between;gap:18px;padding:12px 0;
-    border-bottom:1px solid var(--ligne);font-size:14px;align-items:baseline}
-  .contact-ligne:last-of-type{border-bottom:none}
-  .contact-ligne span{color:var(--gris);font-size:12.5px;letter-spacing:.04em}
-  .contact-ligne a{font-variant-numeric:tabular-nums;color:var(--vert);white-space:nowrap}
-  .contact-ligne a:hover{text-decoration:underline}
-  .adresse{font-size:15px;line-height:1.8;color:var(--encre)}
-  .adresse small{display:block;color:var(--gris);font-size:12.5px;margin-top:8px;line-height:1.6}
-  .horaires{list-style:none;margin-top:6px}
-  .horaires li{display:flex;justify-content:space-between;padding:10px 0;
-    border-bottom:1px dotted rgba(18,33,31,.16);font-size:14px}
-  .horaires li:last-child{border-bottom:none}
-  .horaires b{font-weight:400;font-variant-numeric:tabular-nums}
-
-  /* appel final */
-  .final{padding:88px 24px;text-align:center;border-top:1px solid var(--ligne)}
-  .final h2{max-width:20ch;margin:0 auto}
-  .final p{color:var(--gris);margin:18px auto 0;max-width:46ch;font-size:15.5px}
-  .final .actions{justify-content:center}
-
-  /* pied */
-  footer{border-top:1px solid var(--ligne);padding:34px 24px;background:var(--sable)}
-  .pied{max-width:1180px;margin:0 auto;display:flex;justify-content:space-between;
-    align-items:center;gap:20px;flex-wrap:wrap}
-  .pied p{font-size:12px;color:var(--gris);letter-spacing:.02em}
-  .pied a.inspire{
-    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--vert);border-bottom:1px solid var(--or);padding-bottom:2px;
-  }
-  .pied a.inspire:hover{color:var(--or)}
-
-  /* flottant */
-  .flottant{
-    position:fixed;right:20px;bottom:20px;z-index:60;
-    background:var(--vert);color:var(--sable);
-    padding:13px 20px;border-radius:100px;font-size:13px;letter-spacing:.02em;
-    box-shadow:0 12px 30px rgba(14,59,54,.28);
-    display:inline-flex;align-items:center;gap:9px;
-  }
-  .flottant:hover{background:var(--vert-clair)}
-
-  /* révélation */
-  .rev{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
-  .rev.vu{opacity:1;transform:none}
-
-  @media (max-width:900px){
-    nav{display:none}
-    nav.ouvert{
-      display:flex;position:absolute;top:100%;left:0;right:0;
-      flex-direction:column;align-items:flex-start;gap:0;
-      background:var(--sable);border-bottom:1px solid var(--ligne);padding:8px 24px 18px;
-    }
-    nav.ouvert a{padding:11px 0;font-size:14px;width:100%;border-bottom:1px solid var(--ligne)}
-    .burger{display:block}
-    .heros{grid-template-columns:1fr;gap:44px;padding-top:52px}
-    .visuel{aspect-ratio:16/11;order:-1}
-    .services{grid-template-columns:1fr}
-    .visa .interieur,.infos .interieur{grid-template-columns:1fr;gap:34px}
-    .equipe{grid-template-columns:repeat(2,1fr)}
-    section{padding:58px 20px}
-  }
-  @media (max-width:560px){
-    .equipe{grid-template-columns:1fr}
-    .chiffres{gap:12px}
-    .chiffres b{font-size:22px}
-    .flottant{right:12px;bottom:12px;padding:11px 16px;font-size:12px}
-    .pied{flex-direction:column;align-items:flex-start}
-  }
-  @media (prefers-reduced-motion:reduce){
-    .rev{opacity:1;transform:none;transition:none}
-    html{scroll-behavior:auto}
-  }
-</style>
-</head>
-<body>
-
-<header>
-  <div class="barre">
-    <a class="marque" href="#top">
-      <span class="sceau">PLK</span>
-      <span class="marque-nom">Polyclinique de Kinshasa
-        <small>Depuis 1961 · Gombe</small>
-      </span>
-    </a>
-    <nav id="nav">
-      <a href="#services">Services</a>
-      <a href="#visa">Visa USA</a>
-      <a href="#equipe">Équipe</a>
-      <a href="#infos">Nous trouver</a>
-      <a class="btn" href="tel:+243852495525">Prendre rendez-vous</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button>
-  </div>
-</header>
-
-<main id="top">
-
-  <div class="heros">
-    <div>
-      <span class="etiquette">Établissement médical · Kinshasa</span>
-      <h1>Une médecine de proximité, <em>rigoureuse</em> et discrète.</h1>
-      <p class="chapeau">
-        Fondée en 1961 et installée dans des locaux rénovés en 2019, la Polyclinique de
-        Kinshasa réunit consultations spécialisées, imagerie médicale, laboratoire et
-        hôpital de jour au cœur de la Gombe.
-      </p>
-      <div class="actions">
-        <a class="btn" href="tel:+243852495525">Appeler la réception</a>
-        <a class="btn btn-creux" href="#services">Découvrir nos services</a>
-      </div>
-      <div class="chiffres">
-        <div><b>1961</b><span>Année de fondation</span></div>
-        <div><b>2019</b><span>Locaux rénovés</span></div>
-        <div><b>4</b><span>Pôles de soins</span></div>
-      </div>
-    </div>
-
-    <div class="visuel" aria-hidden="true">
-      <div class="cercles">
-        <span class="c1"></span><span class="c2"></span><span class="c3"></span>
-      </div>
-      <div class="croix">Prendre soin</div>
-      <div class="legende">
-        <b>34, avenue des Flamboyants</b>
-        Commune de la Gombe, Kinshasa. Référence : station Total, avenue de la Révolution.
-      </div>
-    </div>
-  </div>
-
-  <section id="services">
-    <div class="interieur">
-      <div class="titre-section rev">
-        <span class="num">01 / Nos pôles</span>
-        <h2>Quatre plateaux, une même exigence.</h2>
-        <p>
-          La plupart des situations peuvent être prises en charge en ambulatoire sur place.
-          Des spécialistes correspondants consultent également à proximité.
-        </p>
-      </div>
-
-      <div class="services rev">
-        <article class="service">
-          <h3><i>01</i>Consultations</h3>
-          <p>Médecine générale et spécialités, pour adultes et enfants, sur rendez-vous.</p>
-          <ul>
-            <li>Médecine générale</li><li>Pédiatrie</li><li>Prénatal</li>
-            <li>ORL</li><li>Neurologie</li><li>Oncologie</li><li>Hématologie</li><li>Drépanocytose</li>
-          </ul>
-        </article>
-
-        <article class="service">
-          <h3><i>02</i>Imagerie médicale</h3>
-          <p>Un plateau d'imagerie numérisé pour un diagnostic rapide et lisible.</p>
-          <ul>
-            <li>Radiologie numérisée</li><li>Mammographie</li>
-            <li>Échographie</li><li>Doppler</li>
-          </ul>
-        </article>
-
-        <article class="service">
-          <h3><i>03</i>Laboratoire</h3>
-          <p>Analyses courantes et examens spécialisés, avec résultats transmis sans détour.</p>
-          <ul>
-            <li>Hématologie</li><li>Biochimie</li>
-            <li>GeneXpert</li><li>Myélogramme</li>
-          </ul>
-        </article>
-
-        <article class="service">
-          <h3><i>04</i>Hôpital de jour</h3>
-          <p>Des soins programmés à la journée, sans hospitalisation complète.</p>
-          <ul>
-            <li>Perfusions</li><li>Chimiothérapie</li>
-            <li>Aérosols</li><li>Anémie SS</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="visa" id="visa">
-    <div class="interieur">
-      <div class="rev">
-        <span class="num">02 / Examens pour visa</span>
-        <h2>Examens médicaux pour le visa américain.</h2>
-        <p>
-          La Polyclinique reçoit les candidats pour la visite médicale exigée par
-          l'ambassade. Examens et vaccinations sont réalisés sur place, après consultation,
-          selon l'âge et le dossier de chacun.
-        </p>
-        <div class="actions" style="margin-top:30px">
-          <a class="btn" href="tel:+243895756366" style="background:var(--sable);color:var(--vert);border-color:var(--sable)">
-            Service visas : +243 895 756 366
-          </a>
-        </div>
-      </div>
-
-      <ul class="liste-visa rev">
-        <li><span>Accueil</span><b>Lun – Ven, 08h – 17h</b></li>
-        <li><span>Samedi</span><b>08h – 12h</b></li>
-        <li><span>Documents</span><b>Passeport + copie</b></li>
-        <li><span>Enfants</span><b>Carte de vaccination</b></li>
-        <li><span>Candidats DV</span><b>4 photos format US</b></li>
-        <li><span>Examens et vaccins</span><b>Réalisés sur place</b></li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="equipe">
-    <div class="interieur">
-      <div class="titre-section rev">
-        <span class="num">03 / L'équipe</span>
-        <h2>Des praticiens installés dans la durée.</h2>
-        <p>
-          Une équipe médicale stable, formée à Kinshasa, Barcelone, Marseille ou Lyon,
-          appuyée par une administration dédiée aux conventions d'entreprise.
-        </p>
-      </div>
-
-      <div class="equipe rev">
-        <div class="medecin"><b>Dr Jean-Baptiste Juste</b><span>Médecin directeur</span></div>
-        <div class="medecin"><b>Dr Richard Munyoka</b><span>Gynécologie · prénatal</span></div>
-        <div class="medecin"><b>Dr Daniel Baume</b><span>Hématologie · oncologie</span></div>
-        <div class="medecin"><b>Dr Yves Nzanzu</b><span>Radiologie · imagerie</span></div>
-        <div class="medecin"><b>Dr Rosette Lepira</b><span>Pédiatrie · allergologie</span></div>
-        <div class="medecin"><b>Mme Andjo Likinda</b><span>Administration</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="infos" id="infos">
-    <div class="interieur">
-      <div class="bloc-info rev">
-        <h3>Nous joindre</h3>
-        <div class="contact-ligne">
-          <span>Rendez-vous &amp; questions médicales</span>
-          <a href="tel:+243852495525">+243 852 495 525</a>
-        </div>
-        <div class="contact-ligne">
-          <span>Visas USA &amp; analyses</span>
-          <a href="tel:+243895756366">+243 895 756 366</a>
-        </div>
-        <div class="contact-ligne">
-          <span>Administration &amp; conventions</span>
-          <a href="tel:+243815013424">+243 815 013 424</a>
-        </div>
-        <div class="contact-ligne">
-          <span>Courriel</span>
-          <a href="mailto:polyclinique.kinshasa@gmail.com">polyclinique.kinshasa@gmail.com</a>
-        </div>
-      </div>
-
-      <div class="bloc-info rev">
-        <h3>Adresse &amp; horaires</h3>
-        <p class="adresse">
-          34, avenue des Flamboyants<br>
-          Commune de la Gombe, Kinshasa
-          <small>Référence : station Total, avenue de la Révolution (ex 24 novembre).</small>
-        </p>
-        <ul class="horaires" style="margin-top:22px">
-          <li><span>Lundi – Vendredi</span><b>08h00 – 17h00</b></li>
-          <li><span>Samedi</span><b>08h00 – 12h00</b></li>
-          <li><span>Conventions d'entreprise</span><b>Sur dossier</b></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <div class="final">
-    <h2>Un doute sur un examen ou une convention ?</h2>
-    <p>Un appel suffit pour savoir à quel service vous adresser et préparer votre venue.</p>
-    <div class="actions">
-      <a class="btn" href="tel:+243852495525">+243 852 495 525</a>
-      <a class="btn btn-creux" href="https://wa.me/243852495525">Écrire sur WhatsApp</a>
-    </div>
-  </div>
-
+:root{--ac:#2A6F5F;--tac:#2A6F5F;--sur:#FFFFFF;--ink:#16130F;--mut:#5B544A;--bg:#FBF8F3;--car:#FFFFFF;--fil:#E4DDD0;--r:10px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;margin:0;font-weight:700}
+a{color:inherit}.sr{position:absolute;left:-9999px;top:0;min-height:44px;min-width:44px;padding:12px 16px;background:#fff;color:#000;z-index:99}.sr:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--fil)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.marque{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}.marque b{font:700 18px/1.1 'Fraunces',serif}
+.logo{border-radius:8px;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:var(--r);background:var(--ac);color:var(--sur);font:600 16px/1 Inter,sans-serif;border:0;text-decoration:none;cursor:pointer}
+.btn.sec{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:active{transform:translateY(1px)}
+.hero{padding:44px 0 36px}.hero .meta{color:var(--mut);margin:0 0 14px;font-size:15px;letter-spacing:.02em}
+.hero h1{font-size:clamp(30px,7vw,54px);max-width:16ch}.hero p.acc{font-size:18px;color:var(--mut);max-width:48ch;margin:16px 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.atouts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.atouts li{padding:14px 16px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r);font-size:15px;border-left:4px solid var(--ac)}
+section{padding:36px 0;border-top:1px solid var(--fil)}section>.wrap>h2{font-size:clamp(24px,5vw,34px);margin-bottom:6px}
+.sous{color:var(--mut);margin:0 0 22px;max-width:58ch}.note-prix{font-size:14px;color:var(--mut);margin:-12px 0 20px;padding:8px 12px;border-left:3px solid var(--ac);background:var(--car)}
+.outil{display:grid;gap:22px}@media(min-width:860px){.outil{grid-template-columns:1.1fr .9fr;align-items:start}}
+.arts{list-style:none;margin:0;padding:0;border:1px solid var(--fil);border-radius:var(--r);background:var(--car);overflow:hidden}
+.art{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t p" "q q";gap:6px 14px;padding:14px 16px;border-bottom:1px solid var(--fil);align-items:center}
+.art:last-child{border-bottom:0}.art-t{grid-area:t;display:flex;flex-direction:column}.art-t strong{font-weight:600}.art-t span{color:var(--mut);font-size:14px}
+.art-p{grid-area:p;font-weight:600;white-space:nowrap}.qte{grid-area:q;display:flex;align-items:center;gap:6px;justify-self:start}
+@media(min-width:560px){.art{grid-template-columns:1fr auto auto;grid-template-areas:"t p q"}}
+.qte button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font:600 22px/1 Inter;cursor:pointer;color:var(--ink)}
+.qte output{min-width:34px;text-align:center;font-weight:600;font-size:17px}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px;margin-top:12px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r)}
+.total b{font:700 26px/1 'Fraunces',serif;color:var(--tac)}
+.radios{display:grid;gap:10px}.radio{display:grid;grid-template-columns:auto auto 1fr auto;gap:12px;align-items:center;padding:14px 16px;background:var(--car);border:1.5px solid var(--fil);border-radius:var(--r);cursor:pointer;min-height:56px}
+.radio:has(input:checked){border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+.radio input{width:28px;height:28px;accent-color:var(--ac);margin:0}.vig{width:72px;height:72px;object-fit:cover;border-radius:8px;display:block}.radio:not(:has(.vig)){grid-template-columns:auto 1fr auto}.heroimg{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:14px;margin-top:26px;display:block}.radio em{display:block;font-style:normal;color:var(--mut);font-size:14px}.radio b{white-space:nowrap}
+form.fiche{background:var(--car);border:1px solid var(--fil);border-radius:14px;padding:20px;display:grid;gap:14px}
+form.fiche h3{font-size:22px}form.fiche label{display:grid;gap:6px;font-weight:500;font-size:15px}
+form.fiche input:not([type=checkbox]):not([type=radio]),form.fiche select{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #B9B0A0;border-radius:8px;font:400 16px/1.2 Inter;background:#fff;color:var(--ink)}
+.chk{display:flex!important;grid-template-columns:none!important;align-items:center;gap:12px;min-height:48px}.chk input{width:28px;height:28px;accent-color:var(--ac);margin:0}
+.err{color:#A3261B;font-size:14px;min-height:0;margin:0}
+.ok{background:#EAF5EE;border:1px solid #8CC5A0;color:#14502B;padding:14px;border-radius:8px;display:none}
+.ok.on{display:block}
+.apropos{display:grid;gap:8px;color:var(--mut)}
+footer{border-top:1px solid var(--fil);padding:26px 0 90px;color:var(--mut);font-size:14px}
+footer .ys{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:var(--ink);font-weight:600}
+.flot{position:fixed;left:12px;right:12px;bottom:12px;z-index:30}@media(min-width:860px){.flot{display:none}}
+.flot .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<a class="sr" href="#outil">Aller à l'outil</a>
+<header class="top"><div class="wrap bar"><a class="marque" href="#" onclick="scrollTo({top:0});return false"><b>Polyclinique de Kinshasa</b></a>
+<a class="btn" href="#outil" data-action="aller-outil">Rendez-vous</a></div></header>
+<main>
+<div class="wrap hero"><p class="meta">Soins, imagerie et laboratoire · Gombe</p>
+<h1>Se faire soigner sans attendre au téléphone.</h1><p class="acc">Choisissez le service et le créneau: la réception confirme dans l&#x27;heure, pendant les heures d&#x27;ouverture. Pour une urgence, appelez directement.</p>
+<div class="cta"><a class="btn" href="#outil" data-action="aller-outil">Demander un rendez-vous</a>
+<a class="btn sec" href="https://wa.me/243852495525?text=Bonjour,%20je%20vous%20écris%20depuis%20votre%20site." data-wa-direct>Écrire sur WhatsApp</a></div><ul class="atouts"><li>Consultations sur rendez-vous</li><li>Imagerie et laboratoire</li><li>Pour une urgence, appelez sans passer par le formulaire</li></ul></div>
+<section id="outil"><div class="wrap"><h2>Demander un rendez-vous</h2><p class="sous">Dites-nous le motif et le créneau souhaité. L&#x27;accueil vous confirme par WhatsApp.</p>
+<div class="outil"><div><ul class="arts"><li class="art simple"><div class="art-t"><strong>Médecine générale</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Pédiatrie</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Gynécologie</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Imagerie (radiologie, échographie)</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Laboratoire d&#x27;analyses</strong><span></span></div><div class="art-p"></div></li></ul></div>
+<form class="fiche" data-outil="rdv" novalidate><h3>Vos informations</h3><label>Nom du patient<input type="text" name="nom" autocomplete="name" required></label><label>Téléphone<input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label><label>Motif / service<select name="service" required><option value="">Choisir…</option><option>Médecine générale</option><option>Pédiatrie</option><option>Gynécologie</option><option>Imagerie (radiologie, échographie)</option><option>Laboratoire d&#x27;analyses</option></select></label><label>Jour souhaité<input type="date" name="date"  required></label><label>Créneau<select name="heure" required><option value="">Choisir…</option><option>Matin (8h-12h)</option><option>Après-midi (12h-17h)</option><option>Soir (17h-19h)</option></select></label><label class="chk"><input type="checkbox" name="urgence" value="Oui"><span>C&#x27;est urgent</span></label><p class="err" role="alert" id="err"></p>
+<button class="btn" type="submit">Demander ce rendez-vous</button><a data-wa href="#" hidden>Ouvrir WhatsApp</a>
+<p class="ok" id="ok">Demande prête. Si WhatsApp ne s'ouvre pas, appuyez sur le bouton ci-dessous.</p></form></div></div></section>
+<section><div class="wrap apropos"><h2>Nous trouver</h2><p>Gombe, Kinshasa</p><p class="meta">Urgences: appelez directement</p><p><a href="tel:+243852495525" style="font-weight:600">+243 852 495 525</a></p></div></section>
 </main>
-
-<footer>
-  <div class="pied">
-    <p>© 2026 Polyclinique de Kinshasa · 34, avenue des Flamboyants, Gombe, Kinshasa</p>
-    <a class="inspire" href="tel:+243977555768">Inspire by YuuStore</a>
-  </div>
-</footer>
-
-<a class="flottant" href="tel:+243852495525">
-  <span aria-hidden="true">✆</span> Prendre rendez-vous
-</a>
-
+<footer><div class="wrap">© Polyclinique de Kinshasa · Maquette de démonstration<br><a class="ys" href="https://wa.me/243977555768">Inspire by YuuStore</a></div></footer>
+<div class="flot"><a class="btn" href="#outil" data-action="aller-outil">Demander un rendez-vous</a></div>
 <script>
-  (function(){
-    var burger = document.getElementById('burger');
-    var nav = document.getElementById('nav');
-    if (burger && nav) {
-      burger.addEventListener('click', function(){
-        nav.classList.toggle('ouvert');
-        burger.textContent = nav.classList.contains('ouvert') ? '✕' : '☰';
-      });
-      nav.querySelectorAll('a').forEach(function(a){
-        a.addEventListener('click', function(){
-          nav.classList.remove('ouvert');
-          burger.textContent = '☰';
-        });
-      });
-    }
-
-    var cibles = document.querySelectorAll('.rev');
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function(entrees){
-        entrees.forEach(function(e){
-          if (e.isIntersecting) { e.target.classList.add('vu'); io.unobserve(e.target); }
-        });
-      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-      cibles.forEach(function(c){ io.observe(c); });
-    } else {
-      cibles.forEach(function(c){ c.classList.add('vu'); });
-    }
-  })();
-</script>
-</body>
-</html>
+(function(){
+ var TEL="243852495525",ENTETE="Demande de rendez-vous",NOM="Polyclinique de Kinshasa",KIND="rdv",PANIER=false;
+ var form=document.querySelector('form.fiche'),err=document.getElementById('err'),ok=document.getElementById('ok'),tot=document.getElementById('tot'),lien=form.querySelector('a[data-wa]');
+ var fmt=function(n){return (Math.round(n*100)/100).toLocaleString('fr-FR')+' $'};
+ // --- panier ---
+ var arts=[].slice.call(document.querySelectorAll('.art[data-id]'));
+ function total(){var t=0;arts.forEach(function(a){t+=(+a.dataset.prix)*(+a.querySelector('output').textContent)});if(tot)tot.textContent=fmt(t);return t}
+ arts.forEach(function(a){a.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var o=a.querySelector('output'),v=Math.max(0,Math.min(20,(+o.textContent)+(+b.dataset.d)));o.textContent=v;total()})})});
+ // --- séjour / devis ---
+ function recalc(){
+  var r=form.ownerDocument.querySelector('.radio input:checked');if(!r||!tot)return 0;var p=+r.dataset.prix||0;
+  if(KIND==='sejour'){var a=form.elements.arrivee.value,d=form.elements.depart.value;if(a&&d){var n=Math.round((new Date(d)-new Date(a))/864e5);if(n>0){document.getElementById('nuits').textContent=n+' nuit'+(n>1?'s':'');tot.textContent=fmt(n*p);return n*p}document.getElementById('nuits').textContent='Le départ doit suivre l\'arrivée';tot.textContent='0 $'}return 0}
+  if(KIND==='devis'){var inv=+form.elements.invites.value||0;document.getElementById('nuits').textContent='Estimation pour '+inv+' invités';tot.textContent=fmt(inv*p);return inv*p}return 0}
+ document.querySelectorAll('.radio input,form.fiche input').forEach(function(i){i.addEventListener('input',recalc);i.addEventListener('change',recalc)});recalc();
+ var auj=new Date().toISOString().slice(0,10);[].forEach.call(form.querySelectorAll('input[type=date]'),function(d){if(d.name==='naissance')d.max=auj;else d.min=auj});
+ // --- envoi: message structuré ---
+ form.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
+  var manque=[].filter.call(form.querySelectorAll('[required]'),function(c){return !String(c.value).trim()});
+  if(manque.length){err.textContent='Merci de remplir : '+manque.map(function(c){return (c.closest('label')||{textContent:c.name}).childNodes[0].textContent.trim()}).join(', ');manque[0].focus();return}
+  if(KIND==='sejour'){var A=form.elements.arrivee.value,D=form.elements.depart.value;if(A&&D&&new Date(D)<=new Date(A)){err.textContent='Le départ doit être après l\'arrivée.';form.elements.depart.focus();return}}
+  var horsPlage=[].filter.call(form.querySelectorAll('input[type=date]'),function(d){return d.value&&((d.min&&d.value<d.min)||(d.max&&d.value>d.max))});
+  if(horsPlage.length){err.textContent=horsPlage[0].name==='naissance'?'La date de naissance ne peut pas être dans le futur.':'Choisissez une date à partir d\'aujourd\'hui.';horsPlage[0].focus();return}
+  var tel=form.elements.tel;if(tel&&!/^\+?[0-9 ]{9,15}$/.test(tel.value.trim())){err.textContent='Numéro de téléphone invalide.';tel.focus();return}
+  var L=['*'+ENTETE+'* ('+NOM+')'];
+  if(PANIER){var n=0;arts.forEach(function(a){var q=+a.querySelector('output').textContent;if(q){L.push('• '+q+' x '+a.dataset.nom+(+a.dataset.prix?' ('+fmt(q*a.dataset.prix)+')':''));n++}});
+   if(!n){err.textContent='Ajoutez au moins un article avec le bouton +.';return}if(+total())L.push('Total estimé : '+fmt(total()))}
+  var rd=document.querySelector('.radio input:checked');if(rd)L.push((KIND==='sejour'?'Chambre':'Formule')+' : '+rd.value);
+  if((KIND==='sejour'||KIND==='devis')&&tot)L.push('Estimation : '+tot.textContent);
+  [].forEach.call(form.elements,function(c){if(!c.name||c.type==='radio'||c.type==='submit'||c.type==='button')return;var v=c.type==='checkbox'?(c.checked?'Oui':''):String(c.value).trim();if(!v)return;var lb=c.closest('label'),nom=c.name;if(lb){var sp=lb.querySelector('span');nom=(sp?sp.textContent:lb.childNodes[0].textContent).trim()||c.name}L.push(nom+' : '+v)});
+  var url='https://wa.me/'+TEL+'?text='+encodeURIComponent(L.join('\n'));
+  lien.href=url;lien.hidden=false;lien.className='btn';lien.textContent='Ouvrir WhatsApp avec ma demande';ok.classList.add('on');
+  try{window.open(url,'_blank','noopener')}catch(x){}
+ });
+ [].forEach.call(document.querySelectorAll('[data-action=aller-outil]'),function(a){a.addEventListener('click',function(){setTimeout(function(){var f=form.querySelector('input,select');if(f&&innerWidth>860)f.focus()},400)})});
+})();
+</script></body></html>

@@ -1,338 +1,110 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clinique Vétérinaire Kinoise — Ngaliema, Kinshasa</title>
-<meta name="description" content="Clinique vétérinaire à Kinsuka Mimosa, Ngaliema. Consultations, chirurgie, laboratoire, imagerie, dentisterie, toilettage et pension. Garde 24h/24.">
-<meta name="theme-color" content="#F7F5F0">
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clinique Vétérinaire Kinoise | Clinique vétérinaire, garde 24h/24 à Ngaliema</title>
+<meta name="description" content="La santé de vos animaux, sans détour."><meta name="theme-color" content="#2F5D4A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --fond:#F7F5F0;
-    --papier:#FFFDF8;
-    --encre:#1B2420;
-    --gris:#6C736C;
-    --trait:#DDD8CC;
-    --vert:#2F5D4A;
-    --vert-clair:#E7EDE7;
-    --terre:#B4603A;
-    --max:1080px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{
-    margin:0;background:var(--fond);color:var(--encre);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
-  }
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
-  h1,h2,h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:400;letter-spacing:-.02em;margin:0}
-  .surtitre{
-    font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);
-    display:flex;align-items:center;gap:12px;margin:0 0 18px;
-  }
-  .surtitre::before{content:"";width:26px;height:1px;background:var(--trait);display:inline-block}
-  /* ── bandeau ── */
-  .bandeau{border-bottom:1px solid var(--trait);background:var(--papier)}
-  .bandeau .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:16px;padding-bottom:16px}
-  .marque{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-  .marque b{font-family:Georgia,serif;font-weight:400;font-size:19px;letter-spacing:-.01em}
-  .marque span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
-  .garde{
-    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.04em;
-    border:1px solid var(--vert);color:var(--vert);border-radius:100px;padding:6px 14px;white-space:nowrap;
-  }
-  .point{width:6px;height:6px;border-radius:50%;background:var(--vert);display:inline-block}
-  /* ── hero ── */
-  .hero{padding:74px 0 66px}
-  .hero .grille{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
-  h1{font-size:clamp(38px,5.4vw,60px);line-height:1.06;margin-bottom:22px}
-  h1 em{font-style:italic;color:var(--vert)}
-  .chapeau{font-size:18px;color:#3C463F;max-width:46ch;margin:0 0 32px}
-  .actions{display:flex;flex-wrap:wrap;gap:12px}
-  .bouton{
-    display:inline-flex;align-items:center;gap:10px;border-radius:2px;
-    padding:15px 24px;font-size:14.5px;letter-spacing:.02em;border:1px solid transparent;
-    transition:transform .18s ease, background .18s ease;
-  }
-  .bouton:hover{transform:translateY(-1px)}
-  .plein{background:var(--vert);color:#F7F5F0}
-  .plein:hover{background:#264C3C}
-  .vide{border-color:var(--trait);background:var(--papier);color:var(--encre)}
-  .carte{
-    background:var(--papier);border:1px solid var(--trait);padding:28px 26px 24px;
-  }
-  .carte h3{font-size:15px;letter-spacing:.02em;margin-bottom:16px;font-family:inherit;font-weight:600}
-  .ligne{display:flex;justify-content:space-between;gap:16px;font-size:14px;padding:7px 0;border-bottom:1px dashed var(--trait)}
-  .ligne:last-of-type{border-bottom:0}
-  .ligne span:first-child{color:var(--gris)}
-  .adresse{font-size:13.5px;color:var(--gris);line-height:1.55;margin:18px 0 0;padding-top:16px;border-top:1px solid var(--trait)}
-  /* ── urgence ── */
-  .urgence{background:var(--vert);color:#F1EFE8;padding:44px 0}
-  .urgence .wrap{display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap}
-  .urgence h2{font-size:clamp(22px,2.6vw,29px);line-height:1.25;max-width:24ch}
-  .urgence p{margin:10px 0 0;font-size:14px;color:#CBD8CE;max-width:38ch}
-  .nums{display:flex;flex-direction:column;gap:10px;text-align:right}
-  .nums a{font-size:19px;font-family:Georgia,serif;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
-  .nums a:hover{border-color:#fff}
-  .nums small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#A9C0B1;margin-bottom:6px}
-  /* ── sections ── */
-  section.bloc{padding:82px 0}
-  .bloc .entete{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
-  h2.titre{font-size:clamp(28px,3.6vw,38px);line-height:1.15;max-width:22ch}
-  .entete p{font-size:15px;color:var(--gris);max-width:34ch;margin:0}
-  /* services */
-  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--trait);border:1px solid var(--trait)}
-  .service{background:var(--papier);padding:26px 24px 30px}
-  .service b{display:block;font-family:Georgia,serif;font-weight:400;font-size:12px;color:var(--terre);letter-spacing:.1em;margin-bottom:12px}
-  .service h3{font-size:19px;margin-bottom:8px}
-  .service p{margin:0;font-size:13.5px;color:var(--gris);line-height:1.55}
-  /* visite */
-  .visite{background:var(--vert-clair);border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
-  .etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;counter-reset:pas}
-  .etape{position:relative;padding-top:20px;border-top:1px solid #C9D5CB}
-  .etape h3{font-size:17px;margin-bottom:7px}
-  .etape p{margin:0;font-size:13.5px;color:#4E5A52;line-height:1.6}
-  .etape::before{
-    counter-increment:pas;content:counter(pas,decimal-leading-zero);
-    position:absolute;top:-11px;right:0;background:var(--vert-clair);padding-left:8px;
-    font-family:Georgia,serif;font-size:12px;color:var(--vert);letter-spacing:.08em;
-  }
-  /* equipe + rdv */
-  .duo{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
-  .portrait{border:1px solid var(--trait);background:var(--papier);padding:30px 28px}
-  .portrait .initiales{
-    width:64px;height:64px;border-radius:50%;background:var(--vert-clair);color:var(--vert);
-    display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;margin-bottom:18px;
-  }
-  .portrait h3{font-size:20px;margin-bottom:4px}
-  .portrait .role{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:14px}
-  .portrait p{font-size:13.5px;color:#4E5A52;margin:0}
-  form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .champ{display:flex;flex-direction:column;gap:6px}
-  .champ.large{grid-column:1 / -1}
-  label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
-  input,select,textarea{
-    font:inherit;font-size:14.5px;color:var(--encre);background:var(--papier);
-    border:1px solid var(--trait);border-radius:2px;padding:12px 13px;width:100%;
-  }
-  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--vert);box-shadow:0 0 0 3px rgba(47,93,74,.09)}
-  textarea{resize:vertical;min-height:88px}
-  .envoi{grid-column:1 / -1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px}
-  .envoi small{font-size:12px;color:var(--gris);max-width:34ch;line-height:1.5}
-  button{
-    font:inherit;font-size:14.5px;cursor:pointer;background:var(--vert);color:#F7F5F0;
-    border:0;border-radius:2px;padding:15px 26px;letter-spacing:.02em;
-  }
-  button:hover{background:#264C3C}
-  /* infos */
-  .infos{border-top:1px solid var(--trait);padding:56px 0 64px;background:var(--papier)}
-  .infos .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
-  .infos h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin:0 0 10px;font-weight:600}
-  .infos p,.infos a{font-size:14px;line-height:1.6;margin:0}
-  .infos a{border-bottom:1px solid var(--trait)}
-  footer{border-top:1px solid var(--trait);background:var(--fond)}
-  .pied{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:26px 0 34px;font-size:12.5px;color:var(--gris)}
-  .pied a{border-bottom:1px solid var(--trait);padding-bottom:1px}
-  .pied a:hover{color:var(--vert);border-color:var(--vert)}
-  @media (max-width:900px){
-    .hero{padding:52px 0 48px}
-    .hero .grille,.duo{grid-template-columns:1fr;gap:38px}
-    .services{grid-template-columns:1fr 1fr}
-    .etapes{grid-template-columns:1fr;gap:30px}
-    .infos .grille{grid-template-columns:1fr 1fr;gap:26px}
-    .nums{text-align:left}
-    section.bloc{padding:62px 0}
-  }
-  @media (max-width:560px){
-    body{font-size:16px}
-    .wrap{padding:0 20px}
-    .bandeau .wrap{flex-direction:column;align-items:flex-start;gap:12px}
-    .services{grid-template-columns:1fr}
-    form{grid-template-columns:1fr}
-    .bouton,button{width:100%;justify-content:center}
-    .actions{flex-direction:column}
-    .infos .grille{grid-template-columns:1fr}
-  }
-</style>
-</head>
-<body>
-
-<div class="bandeau">
-  <div class="wrap">
-    <div class="marque"><b>Clinique Vétérinaire Kinoise</b><span>Ngaliema · Kinshasa</span></div>
-    <span class="garde"><i class="point"></i>Garde 24h/24 · 7j/7</span>
-  </div>
-</div>
-
+:root{--ac:#2F5D4A;--tac:#2F5D4A;--sur:#FFFFFF;--ink:#16130F;--mut:#5B544A;--bg:#FBF8F3;--car:#FFFFFF;--fil:#E4DDD0;--r:10px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;margin:0;font-weight:700}
+a{color:inherit}.sr{position:absolute;left:-9999px;top:0;min-height:44px;min-width:44px;padding:12px 16px;background:#fff;color:#000;z-index:99}.sr:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--fil)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.marque{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}.marque b{font:700 18px/1.1 'Fraunces',serif}
+.logo{border-radius:8px;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:var(--r);background:var(--ac);color:var(--sur);font:600 16px/1 Inter,sans-serif;border:0;text-decoration:none;cursor:pointer}
+.btn.sec{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:active{transform:translateY(1px)}
+.hero{padding:44px 0 36px}.hero .meta{color:var(--mut);margin:0 0 14px;font-size:15px;letter-spacing:.02em}
+.hero h1{font-size:clamp(30px,7vw,54px);max-width:16ch}.hero p.acc{font-size:18px;color:var(--mut);max-width:48ch;margin:16px 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.atouts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.atouts li{padding:14px 16px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r);font-size:15px;border-left:4px solid var(--ac)}
+section{padding:36px 0;border-top:1px solid var(--fil)}section>.wrap>h2{font-size:clamp(24px,5vw,34px);margin-bottom:6px}
+.sous{color:var(--mut);margin:0 0 22px;max-width:58ch}.note-prix{font-size:14px;color:var(--mut);margin:-12px 0 20px;padding:8px 12px;border-left:3px solid var(--ac);background:var(--car)}
+.outil{display:grid;gap:22px}@media(min-width:860px){.outil{grid-template-columns:1.1fr .9fr;align-items:start}}
+.arts{list-style:none;margin:0;padding:0;border:1px solid var(--fil);border-radius:var(--r);background:var(--car);overflow:hidden}
+.art{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t p" "q q";gap:6px 14px;padding:14px 16px;border-bottom:1px solid var(--fil);align-items:center}
+.art:last-child{border-bottom:0}.art-t{grid-area:t;display:flex;flex-direction:column}.art-t strong{font-weight:600}.art-t span{color:var(--mut);font-size:14px}
+.art-p{grid-area:p;font-weight:600;white-space:nowrap}.qte{grid-area:q;display:flex;align-items:center;gap:6px;justify-self:start}
+@media(min-width:560px){.art{grid-template-columns:1fr auto auto;grid-template-areas:"t p q"}}
+.qte button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font:600 22px/1 Inter;cursor:pointer;color:var(--ink)}
+.qte output{min-width:34px;text-align:center;font-weight:600;font-size:17px}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px;margin-top:12px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r)}
+.total b{font:700 26px/1 'Fraunces',serif;color:var(--tac)}
+.radios{display:grid;gap:10px}.radio{display:grid;grid-template-columns:auto auto 1fr auto;gap:12px;align-items:center;padding:14px 16px;background:var(--car);border:1.5px solid var(--fil);border-radius:var(--r);cursor:pointer;min-height:56px}
+.radio:has(input:checked){border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+.radio input{width:28px;height:28px;accent-color:var(--ac);margin:0}.vig{width:72px;height:72px;object-fit:cover;border-radius:8px;display:block}.radio:not(:has(.vig)){grid-template-columns:auto 1fr auto}.heroimg{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:14px;margin-top:26px;display:block}.radio em{display:block;font-style:normal;color:var(--mut);font-size:14px}.radio b{white-space:nowrap}
+form.fiche{background:var(--car);border:1px solid var(--fil);border-radius:14px;padding:20px;display:grid;gap:14px}
+form.fiche h3{font-size:22px}form.fiche label{display:grid;gap:6px;font-weight:500;font-size:15px}
+form.fiche input:not([type=checkbox]):not([type=radio]),form.fiche select{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #B9B0A0;border-radius:8px;font:400 16px/1.2 Inter;background:#fff;color:var(--ink)}
+.chk{display:flex!important;grid-template-columns:none!important;align-items:center;gap:12px;min-height:48px}.chk input{width:28px;height:28px;accent-color:var(--ac);margin:0}
+.err{color:#A3261B;font-size:14px;min-height:0;margin:0}
+.ok{background:#EAF5EE;border:1px solid #8CC5A0;color:#14502B;padding:14px;border-radius:8px;display:none}
+.ok.on{display:block}
+.apropos{display:grid;gap:8px;color:var(--mut)}
+footer{border-top:1px solid var(--fil);padding:26px 0 90px;color:var(--mut);font-size:14px}
+footer .ys{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:var(--ink);font-weight:600}
+.flot{position:fixed;left:12px;right:12px;bottom:12px;z-index:30}@media(min-width:860px){.flot{display:none}}
+.flot .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<a class="sr" href="#outil">Aller à l'outil</a>
+<header class="top"><div class="wrap bar"><a class="marque" href="#" onclick="scrollTo({top:0});return false"><b>Clinique Vétérinaire Kinoise</b></a>
+<a class="btn" href="#outil" data-action="aller-outil">Rendez-vous</a></div></header>
 <main>
-
-  <section class="hero">
-    <div class="wrap grille">
-      <div>
-        <p class="surtitre">Kinsuka Mimosa, Ngaliema</p>
-        <h1>La santé de vos animaux, <em>sans détour</em>.</h1>
-        <p class="chapeau">Consultation, chirurgie, analyses, imagerie, dentisterie, toilettage et pension. Une équipe qui suit votre animal d’un bout à l’autre de sa vie, du premier vaccin aux documents de voyage.</p>
-        <div class="actions">
-          <a class="bouton plein" href="#rendez-vous">Demander un rendez-vous</a>
-          <a class="bouton vide" href="tel:+243818128793">Appeler la clinique</a>
-        </div>
-      </div>
-      <aside class="carte">
-        <h3>Horaires d’ouverture</h3>
-        <div class="ligne"><span>Lundi au vendredi</span><span>8h30 – 17h00</span></div>
-        <div class="ligne"><span>Samedi</span><span>9h00 – 15h00</span></div>
-        <div class="ligne"><span>Dimanche</span><span>10h00 – 12h00</span></div>
-        <div class="ligne"><span>Service de garde</span><span>24h/24</span></div>
-        <p class="adresse">4 bis, avenue du Tourisme<br>Kinsuka Mimosa, Ngaliema<br>Kinshasa, RDC</p>
-      </aside>
-    </div>
-  </section>
-
-  <section class="urgence">
-    <div class="wrap">
-      <div>
-        <h2>Une urgence la nuit ou le dimanche ?</h2>
-        <p>La garde répond à toute heure. Appelez avant de vous déplacer, l’équipe vous dit quoi faire en attendant.</p>
-      </div>
-      <div class="nums">
-        <div>
-          <small>Urgences 24h/24</small>
-          <a href="tel:+243818128793">+243 818 128 793</a>
-        </div>
-        <div style="margin-top:14px">
-          <small>Second numéro</small>
-          <a href="tel:+243823512488">+243 823 512 488</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bloc" id="services">
-    <div class="wrap">
-      <div class="entete">
-        <div>
-          <p class="surtitre">Nos services</p>
-          <h2 class="titre">Tout ce dont votre animal a besoin, au même endroit.</h2>
-        </div>
-        <p>Sept services réunis sur place, pour éviter de courir d’un cabinet à l’autre.</p>
-      </div>
-      <div class="services">
-        <div class="service"><b>01</b><h3>Consultation</h3><p>Examen général, suivi, vaccination et prévention adaptés à l’âge et au mode de vie.</p></div>
-        <div class="service"><b>02</b><h3>Chirurgie</h3><p>Interventions programmées et urgences, avec surveillance pendant le réveil.</p></div>
-        <div class="service"><b>03</b><h3>Laboratoire</h3><p>Analyses sanguines et examens courants pour un diagnostic rapide.</p></div>
-        <div class="service"><b>04</b><h3>Imagerie médicale</h3><p>Radiographie et échographie pour voir ce que l’examen seul ne montre pas.</p></div>
-        <div class="service"><b>05</b><h3>Dentisterie</h3><p>Détartrage et soins bucco-dentaires, souvent négligés chez le chien et le chat.</p></div>
-        <div class="service"><b>06</b><h3>Hygiène et toilettage</h3><p>Bain, coupe et entretien du pelage, dans le calme du cabinet.</p></div>
-        <div class="service"><b>07</b><h3>Hospitalisation et pension</h3><p>Place en hospitalisation surveillée, ou pension pendant vos déplacements.</p></div>
-        <div class="service" style="background:var(--vert-clair)"><b>+</b><h3>Documents de voyage</h3><p>Certificats sanitaires et formalités pour voyager avec votre animal.</p></div>
-        <div class="service" style="background:var(--vert-clair)"><b>+</b><h3>Téléconsultation</h3><p>Un premier avis à distance quand le déplacement n’est pas possible.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bloc visite">
-    <div class="wrap">
-      <div class="entete">
-        <div>
-          <p class="surtitre">Avant de venir</p>
-          <h2 class="titre">Trois minutes qui font gagner du temps.</h2>
-        </div>
-      </div>
-      <div class="etapes">
-        <div class="etape"><h3>Le carnet</h3><p>Apportez le carnet de vaccination et les ordonnances en cours. C’est la moitié du dossier.</p></div>
-        <div class="etape"><h3>Le contexte</h3><p>Notez depuis quand les symptômes ont commencé, ce que l’animal mange et ce qui a changé chez vous.</p></div>
-        <div class="etape"><h3>Le transport</h3><p>Prévenez-nous si votre animal supporte mal la caisse ou la voiture : on adapte l’accueil.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bloc" id="rendez-vous">
-    <div class="wrap duo">
-      <div class="portrait">
-        <div class="initiales">PV</div>
-        <h3>Dr Pierre Verhaeghe</h3>
-        <p class="role">Vétérinaire</p>
-        <p>Il accueille les propriétaires avec l’équipe de la clinique, à Kinsuka Mimosa. Chaque consultation commence par une question simple : comment vit votre animal au quotidien ?</p>
-      </div>
-      <div>
-        <p class="surtitre">Rendez-vous</p>
-        <h2 class="titre" style="margin-bottom:14px">Demandez un créneau.</h2>
-        <p style="font-size:15px;color:var(--gris);margin:0 0 26px;max-width:44ch">Remplissez ce formulaire : votre demande part directement sur le WhatsApp de la clinique, qui vous confirme l’heure.</p>
-        <form id="rdv">
-          <div class="champ"><label for="nom">Votre nom</label><input id="nom" name="nom" required placeholder="Nom et prénom"></div>
-          <div class="champ"><label for="tel">Téléphone</label><input id="tel" name="tel" required inputmode="tel" placeholder="+243 …"></div>
-          <div class="champ"><label for="animal">Animal</label><input id="animal" name="animal" placeholder="Chien, chat, perroquet…"></div>
-          <div class="champ">
-            <label for="motif">Motif</label>
-            <select id="motif" name="motif">
-              <option>Consultation / soins</option>
-              <option>Vaccination / prévention</option>
-              <option>Chirurgie</option>
-              <option>Analyses / examens</option>
-              <option>Dentisterie</option>
-              <option>Toilettage / pension</option>
-              <option>Documents de voyage</option>
-              <option>Urgence</option>
-            </select>
-          </div>
-          <div class="champ large"><label for="quand">Jour souhaité</label><input id="quand" name="quand" type="date"></div>
-          <div class="champ large"><label for="note">Précisions</label><textarea id="note" name="note" placeholder="Depuis quand, symptômes, traitements en cours…"></textarea></div>
-          <div class="envoi">
-            <button type="submit">Envoyer sur WhatsApp</button>
-            <small>La demande n’est pas un rendez-vous confirmé : la clinique vous rappelle pour valider l’heure.</small>
-          </div>
-        </form>
-      </div>
-    </div>
-  </section>
-
-  <section class="infos">
-    <div class="wrap grille">
-      <div>
-        <h4>Adresse</h4>
-        <p>4 bis, avenue du Tourisme<br>Kinsuka Mimosa, Ngaliema<br>Kinshasa, RDC</p>
-      </div>
-      <div>
-        <h4>Horaires</h4>
-        <p>Lun – ven : 8h30 – 17h00<br>Sam : 9h00 – 15h00<br>Dim : 10h00 – 12h00</p>
-      </div>
-      <div>
-        <h4>Contact</h4>
-        <p><a href="tel:+243818128793">+243 818 128 793</a><br><a href="tel:+243823512488">+243 823 512 488</a><br><a href="mailto:info@clinvetkin.com">info@clinvetkin.com</a></p>
-      </div>
-      <div>
-        <h4>Urgences</h4>
-        <p>Garde 24h/24, 7j/7.<br>Appelez avant de vous déplacer.</p>
-      </div>
-    </div>
-  </section>
-
+<div class="wrap hero"><p class="meta">Clinique vétérinaire, garde 24h/24 · Ngaliema</p>
+<h1>La santé de vos animaux, sans détour.</h1><p class="acc">Consultation, chirurgie, analyses, imagerie, dentisterie, toilettage et pension. Une équipe qui suit votre animal du premier vaccin aux documents de voyage.</p>
+<div class="cta"><a class="btn" href="#outil" data-action="aller-outil">Demander un rendez-vous pour votre animal</a>
+<a class="btn sec" href="https://wa.me/243818128793?text=Bonjour,%20je%20vous%20écris%20depuis%20votre%20site." data-wa-direct>Écrire sur WhatsApp</a></div><ul class="atouts"><li>Garde 24h/24, 7j/7</li><li>Sept services réunis sur place</li><li>Documents de voyage et téléconsultation</li></ul></div>
+<section id="outil"><div class="wrap"><h2>Demander un rendez-vous pour votre animal</h2><p class="sous">Dites-nous qui est le patient et pourquoi vous venez: la clinique prépare l&#x27;accueil et vous confirme sur WhatsApp. En cas d&#x27;urgence, appelez directement.</p>
+<div class="outil"><div><ul class="arts"><li class="art simple"><div class="art-t"><strong>Consultation et soins</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Vaccination et prévention</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Chirurgie</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Analyses et examens</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Imagerie (radiographie, échographie)</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Dentisterie</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Toilettage et pension</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Documents de voyage</strong><span></span></div><div class="art-p"></div></li><li class="art simple"><div class="art-t"><strong>Téléconsultation</strong><span></span></div><div class="art-p"></div></li></ul></div>
+<form class="fiche" data-outil="rdv" novalidate><h3>Vos informations</h3><label>Votre nom<input type="text" name="nom" autocomplete="name" required></label><label>Téléphone<input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label><label>Espèce de l&#x27;animal<select name="espece" required><option value="">Choisir…</option><option>Chien</option><option>Chat</option><option>Oiseau</option><option>Lapin ou rongeur</option><option>Autre</option></select></label><label>Nom de l&#x27;animal<input type="text" name="animal"  required></label><label>Motif / service<select name="service" required><option value="">Choisir…</option><option>Consultation et soins</option><option>Vaccination et prévention</option><option>Chirurgie</option><option>Analyses et examens</option><option>Imagerie (radiographie, échographie)</option><option>Dentisterie</option><option>Toilettage et pension</option><option>Documents de voyage</option><option>Téléconsultation</option></select></label><label>Jour souhaité<input type="date" name="date"  required></label><label class="chk"><input type="checkbox" name="urgence" value="Oui"><span>C&#x27;est une urgence (je vais aussi appeler)</span></label><p class="err" role="alert" id="err"></p>
+<button class="btn" type="submit">Demander le rendez-vous</button><a data-wa href="#" hidden>Ouvrir WhatsApp</a>
+<p class="ok" id="ok">Demande prête. Si WhatsApp ne s'ouvre pas, appuyez sur le bouton ci-dessous.</p></form></div></div></section>
+<section><div class="wrap apropos"><h2>Nous trouver</h2><p>4 bis, avenue du Tourisme, Kinsuka Mimosa, Ngaliema, Kinshasa</p><p class="meta">Lundi au vendredi 8h30-17h00, samedi 9h-15h, dimanche 10h-12h. Garde 24h/24: +243 818 128 793 ou +243 823 512 488.</p><p><a href="tel:+243818128793" style="font-weight:600">+243 818 128 793</a></p></div></section>
 </main>
-
-<footer>
-  <div class="wrap pied">
-    <span>Clinique Vétérinaire Kinoise · Ngaliema, Kinshasa</span>
-    <a href="https://wa.me/243977555768" target="_blank" rel="noopener">Inspire by YuuStore</a>
-  </div>
-</footer>
-
+<footer><div class="wrap">© Clinique Vétérinaire Kinoise · Maquette de démonstration<br><a class="ys" href="https://wa.me/243977555768">Inspire by YuuStore</a></div></footer>
+<div class="flot"><a class="btn" href="#outil" data-action="aller-outil">Demander un rendez-vous pour votre animal</a></div>
 <script>
-  document.getElementById('rdv').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var v = function (id) { return (document.getElementById(id).value || '').trim(); };
-    var texte = "Bonjour, je souhaite un rendez-vous à la Clinique Vétérinaire Kinoise.\n"
-      + "Nom : " + v('nom') + "\n"
-      + "Téléphone : " + v('tel') + "\n"
-      + "Animal : " + (v('animal') || 'non précisé') + "\n"
-      + "Motif : " + v('motif') + "\n"
-      + "Jour souhaité : " + (v('quand') || 'à convenir') + "\n"
-      + (v('note') ? "Précisions : " + v('note') + "\n" : "")
-      + "Merci.";
-    window.open('https://wa.me/243818128793?text=' + encodeURIComponent(texte), '_blank');
-  });
-</script>
-
-</body>
-</html>
+(function(){
+ var TEL="243818128793",ENTETE="Rendez-vous vétérinaire",NOM="Clinique Vétérinaire Kinoise",KIND="rdv",PANIER=false;
+ var form=document.querySelector('form.fiche'),err=document.getElementById('err'),ok=document.getElementById('ok'),tot=document.getElementById('tot'),lien=form.querySelector('a[data-wa]');
+ var fmt=function(n){return (Math.round(n*100)/100).toLocaleString('fr-FR')+' $'};
+ // --- panier ---
+ var arts=[].slice.call(document.querySelectorAll('.art[data-id]'));
+ function total(){var t=0;arts.forEach(function(a){t+=(+a.dataset.prix)*(+a.querySelector('output').textContent)});if(tot)tot.textContent=fmt(t);return t}
+ arts.forEach(function(a){a.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var o=a.querySelector('output'),v=Math.max(0,Math.min(20,(+o.textContent)+(+b.dataset.d)));o.textContent=v;total()})})});
+ // --- séjour / devis ---
+ function recalc(){
+  var r=form.ownerDocument.querySelector('.radio input:checked');if(!r||!tot)return 0;var p=+r.dataset.prix||0;
+  if(KIND==='sejour'){var a=form.elements.arrivee.value,d=form.elements.depart.value;if(a&&d){var n=Math.round((new Date(d)-new Date(a))/864e5);if(n>0){document.getElementById('nuits').textContent=n+' nuit'+(n>1?'s':'');tot.textContent=fmt(n*p);return n*p}document.getElementById('nuits').textContent='Le départ doit suivre l\'arrivée';tot.textContent='0 $'}return 0}
+  if(KIND==='devis'){var inv=+form.elements.invites.value||0;document.getElementById('nuits').textContent='Estimation pour '+inv+' invités';tot.textContent=fmt(inv*p);return inv*p}return 0}
+ document.querySelectorAll('.radio input,form.fiche input').forEach(function(i){i.addEventListener('input',recalc);i.addEventListener('change',recalc)});recalc();
+ var auj=new Date().toISOString().slice(0,10);[].forEach.call(form.querySelectorAll('input[type=date]'),function(d){if(d.name==='naissance')d.max=auj;else d.min=auj});
+ // --- envoi: message structuré ---
+ form.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
+  var manque=[].filter.call(form.querySelectorAll('[required]'),function(c){return !String(c.value).trim()});
+  if(manque.length){err.textContent='Merci de remplir : '+manque.map(function(c){return (c.closest('label')||{textContent:c.name}).childNodes[0].textContent.trim()}).join(', ');manque[0].focus();return}
+  if(KIND==='sejour'){var A=form.elements.arrivee.value,D=form.elements.depart.value;if(A&&D&&new Date(D)<=new Date(A)){err.textContent='Le départ doit être après l\'arrivée.';form.elements.depart.focus();return}}
+  var horsPlage=[].filter.call(form.querySelectorAll('input[type=date]'),function(d){return d.value&&((d.min&&d.value<d.min)||(d.max&&d.value>d.max))});
+  if(horsPlage.length){err.textContent=horsPlage[0].name==='naissance'?'La date de naissance ne peut pas être dans le futur.':'Choisissez une date à partir d\'aujourd\'hui.';horsPlage[0].focus();return}
+  var tel=form.elements.tel;if(tel&&!/^\+?[0-9 ]{9,15}$/.test(tel.value.trim())){err.textContent='Numéro de téléphone invalide.';tel.focus();return}
+  var L=['*'+ENTETE+'* ('+NOM+')'];
+  if(PANIER){var n=0;arts.forEach(function(a){var q=+a.querySelector('output').textContent;if(q){L.push('• '+q+' x '+a.dataset.nom+(+a.dataset.prix?' ('+fmt(q*a.dataset.prix)+')':''));n++}});
+   if(!n){err.textContent='Ajoutez au moins un article avec le bouton +.';return}if(+total())L.push('Total estimé : '+fmt(total()))}
+  var rd=document.querySelector('.radio input:checked');if(rd)L.push((KIND==='sejour'?'Chambre':'Formule')+' : '+rd.value);
+  if((KIND==='sejour'||KIND==='devis')&&tot)L.push('Estimation : '+tot.textContent);
+  [].forEach.call(form.elements,function(c){if(!c.name||c.type==='radio'||c.type==='submit'||c.type==='button')return;var v=c.type==='checkbox'?(c.checked?'Oui':''):String(c.value).trim();if(!v)return;var lb=c.closest('label'),nom=c.name;if(lb){var sp=lb.querySelector('span');nom=(sp?sp.textContent:lb.childNodes[0].textContent).trim()||c.name}L.push(nom+' : '+v)});
+  var url='https://wa.me/'+TEL+'?text='+encodeURIComponent(L.join('\n'));
+  lien.href=url;lien.hidden=false;lien.className='btn';lien.textContent='Ouvrir WhatsApp avec ma demande';ok.classList.add('on');
+  try{window.open(url,'_blank','noopener')}catch(x){}
+ });
+ [].forEach.call(document.querySelectorAll('[data-action=aller-outil]'),function(a){a.addEventListener('click',function(){setTimeout(function(){var f=form.querySelector('input,select');if(f&&innerWidth>860)f.focus()},400)})});
+})();
+</script></body></html>

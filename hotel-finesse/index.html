@@ -1,239 +1,110 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hôtel Finesse — Bandalungwa, Kinshasa</title>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hôtel Finesse | Hôtel à Bandalungwa</title>
+<meta name="description" content="Un séjour simple et confortable."><meta name="theme-color" content="#7A4B2A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{--nuit:#1d1a17;--sable:#f7f2ea;--terre:#7d4a2d;--olive:#5c6350;
-        --trait:#e0d6c7;--sourdine:#7a7268}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--sable);color:var(--nuit);
-       font:16px/1.7 "Helvetica Neue",Arial,sans-serif}
-  h1,h2,h3{font-family:"Didot","Georgia",serif;font-weight:400;margin:0}
-  .haut{background:var(--nuit);color:#efe7db;font-size:12.5px;letter-spacing:.06em}
-  .haut div{max-width:1040px;margin:0 auto;padding:10px 24px;display:flex;
-            justify-content:space-between;flex-wrap:wrap;gap:10px}
-  header{max-width:1040px;margin:0 auto;padding:26px 24px;display:flex;
-         justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-  .nom{font-family:"Didot",Georgia,serif;font-size:26px;letter-spacing:.12em;
-       text-transform:uppercase}
-  .nom small{display:block;font-family:inherit;font-size:10px;letter-spacing:.32em;
-             color:var(--sourdine);margin-top:4px}
-  nav{display:flex;gap:24px;font-size:13.5px;letter-spacing:.04em}
-  nav a{text-decoration:none;color:var(--nuit);opacity:.8}
-  nav a:hover{opacity:1}
-  .bouton{background:var(--terre);color:#fff;padding:13px 24px;text-decoration:none;
-          font-size:13.5px;letter-spacing:.05em;display:inline-block;border:none;cursor:pointer}
-  .bouton.mince{background:transparent;color:var(--nuit);border:1px solid var(--nuit)}
-  .entree{max-width:1040px;margin:0 auto;padding:70px 24px 54px;text-align:center}
-  .entree p.sur{font-size:11px;letter-spacing:.3em;text-transform:uppercase;
-                color:var(--terre);margin:0 0 20px}
-  .entree h1{font-size:52px;line-height:1.1;max-width:19ch;margin:0 auto}
-  .entree p{max-width:52ch;margin:24px auto 0;color:#4a443d}
-  .entree .actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .filet{max-width:1040px;margin:0 auto;padding:0 24px}
-  .filet div{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--trait);
-             border-bottom:1px solid var(--trait);padding:26px 0;gap:20px;text-align:center}
-  .filet b{display:block;font-family:Georgia,serif;font-size:22px}
-  .filet span{font-size:12.5px;color:var(--sourdine);letter-spacing:.05em}
-  section{max-width:1040px;margin:0 auto;padding:64px 24px}
-  .tete{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;
-        margin-bottom:36px;flex-wrap:wrap}
-  .tete h2{font-size:34px}
-  .tete p{margin:0;color:var(--sourdine);font-size:14px;max-width:44ch}
-  .chambres{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;
-            background:var(--trait);border:1px solid var(--trait)}
-  .chambres article{background:var(--sable);padding:28px 24px;display:flex;
-                    flex-direction:column;gap:10px}
-  .chambres h3{font-size:21px}
-  .chambres p{margin:0;font-size:14px;color:#4a443d;flex:1}
-  .prix{font-family:Georgia,serif;font-size:19px;color:var(--terre)}
-  .prix small{font-family:inherit;font-size:12px;color:var(--sourdine)}
-  .reserver{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-  form{display:grid;gap:16px}
-  label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--sourdine)}
-  input,select,textarea{width:100%;padding:12px;border:1px solid var(--trait);background:#fff;
-    font:15px/1.4 inherit;color:var(--nuit)}
-  input:focus,select:focus,textarea:focus{outline:2px solid var(--olive);outline-offset:-1px}
-  .deux{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .note{font-size:13px;color:var(--sourdine);margin:0}
-  .reponse{border:1px solid var(--olive);background:#f3f5ef;padding:20px;font-size:14px;
-           display:none}
-  .reponse.on{display:block}
-  .infos{font-size:14px;color:#4a443d}
-  .infos dt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--sourdine);
-            margin-top:18px}
-  .infos dd{margin:3px 0 0}
-  footer{background:var(--nuit);color:#d9d0c3;margin-top:30px}
-  footer div{max-width:1040px;margin:0 auto;padding:32px 24px;display:flex;
-             justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12.5px}
-  footer a{color:#efe7db;text-decoration:none;border-bottom:1px solid #6b6257}
-  @media(max-width:820px){
-    .entree h1{font-size:34px} nav{display:none}
-    .filet div{grid-template-columns:1fr}
-    .reserver{grid-template-columns:1fr;gap:34px}
-  }
-</style>
-</head>
-<body>
-<div class="haut"><div>
-  <span>Réservations · +243 890 000 471</span>
-  <span>Bandalungwa, Kinshasa · Ouvert toute l'année</span>
-</div></div>
-<header>
-  <div class="nom">Hôtel Finesse<small>Bandalungwa · Kinshasa</small></div>
-  <nav>
-    <a href="#chambres">Chambres</a>
-    <a href="#services">Services</a>
-    <a href="#acces">Accès</a>
-    <a href="#reserver">Réserver</a>
-  </nav>
-  <a class="bouton" href="#reserver">Réserver</a>
-</header>
-
-<div class="entree">
-  <p class="sur">Vingt-quatre chambres</p>
-  <h1>Dormir au calme, à dix minutes du centre.</h1>
-  <p>Un hôtel de quartier à Bandalungwa, sans bruit de boulevard. Chambres climatisées,
-     eau chaude, groupe électrogène, parking fermé. Réservation directe, sans commission
-     d'agence en ligne.</p>
-  <div class="actions">
-    <a class="bouton" href="#reserver">Vérifier une disponibilité</a>
-    <a class="bouton mince" href="tel:+243890000471">Appeler la réception</a>
-  </div>
-</div>
-
-<div class="filet"><div>
-  <span><b>24</b>chambres</span>
-  <span><b>10 min</b>du centre-ville</span>
-  <span><b>0 $</b>de frais de réservation</span>
-</div></div>
-
-<section id="chambres">
-  <div class="tete">
-    <h2>Les chambres</h2>
-    <p>Trois catégories, toutes climatisées, avec salle d'eau privée et eau chaude.</p>
-  </div>
-  <div class="chambres">
-    <article>
-      <h3>Standard</h3>
-      <p>Lit double, climatisation, télévision, salle d'eau privée. Idéale pour une nuit d'étape.</p>
-      <div class="prix">45 $ <small>/ nuit</small></div>
-    </article>
-    <article>
-      <h3>Confort</h3>
-      <p>Lit double, bureau, réfrigérateur, balcon sur la cour intérieure. Pour un séjour de plusieurs jours.</p>
-      <div class="prix">65 $ <small>/ nuit</small></div>
-    </article>
-    <article>
-      <h3>Suite</h3>
-      <p>Deux pièces, salon séparé, climatisation dans chaque pièce. Pour un séjour en famille ou un déplacement professionnel.</p>
-      <div class="prix">95 $ <small>/ nuit</small></div>
-    </article>
-  </div>
-</section>
-
-<section id="services">
-  <div class="tete">
-    <h2>Ce qui est compris</h2>
-    <p>Ce qui manque le plus souvent ailleurs, et qui est ici sans supplément.</p>
-  </div>
-  <div class="chambres">
-    <article><h3>Électricité sans coupure</h3><p>Groupe électrogène et onduleur. La climatisation et le wifi continuent même pendant les coupures.</p></article>
-    <article><h3>Wifi dans les chambres</h3><p>Connexion incluse, suffisante pour les appels vidéo. Pas de supplément à la nuit.</p></article>
-    <article><h3>Petit-déjeuner</h3><p>Servi de 6h30 à 10h, dans la salle du bas ou en chambre sur demande.</p></article>
-    <article><h3>Parking fermé</h3><p>Gardien de nuit, portail fermé, quatre places réservées aux clients.</p></article>
-    <article><h3>Eau chaude</h3><p>Chauffe-eau dans chaque salle d'eau, sans horaire de coupure.</p></article>
-    <article><h3>Réception 24h</h3><p>Quelqu'un à l'accueil à toute heure, y compris pour une arrivée tardive.</p></article>
-  </div>
-</section>
-
-<section id="reserver">
-  <div class="tete">
-    <h2>Demander une réservation</h2>
-    <p>La réception confirme la disponibilité et le prix par téléphone ou WhatsApp.</p>
-  </div>
-  <div class="reserver">
-    <div class="infos">
-      <dl>
-        <dt>Adresse</dt><dd>Bandalungwa, Kinshasa<br>À dix minutes du centre-ville</dd>
-        <dt>Réception</dt><dd>+243 890 000 471<br>+243 813 799 188</dd>
-        <dt>Arrivée</dt><dd>À partir de 14h</dd>
-        <dt>Départ</dt><dd>Avant 11h</dd>
-        <dt>Paiement</dt><dd>Espèces, Airtel Money, Orange Money, M-Pesa</dd>
-      </dl>
-    </div>
-    <form id="f" novalidate>
-      <div class="deux">
-        <div><label for="nom">Nom</label><input id="nom" name="nom" required></div>
-        <div><label for="tel">Téléphone</label><input id="tel" name="tel" required></div>
-      </div>
-      <div class="deux">
-        <div><label for="arrivee">Arrivée</label><input id="arrivee" name="arrivee" type="date" required></div>
-        <div><label for="depart">Départ</label><input id="depart" name="depart" type="date" required></div>
-      </div>
-      <div class="deux">
-        <div><label for="chambre">Chambre</label>
-          <select id="chambre" name="chambre">
-            <option>Standard — 45 $</option><option>Confort — 65 $</option><option>Suite — 95 $</option>
-          </select></div>
-        <div><label for="personnes">Personnes</label>
-          <select id="personnes" name="personnes">
-            <option>1</option><option>2</option><option>3</option><option>4</option>
-          </select></div>
-      </div>
-      <div>
-        <label for="demande">Demande particulière</label>
-        <textarea id="demande" name="demande" rows="3" placeholder="Arrivée tardive, étage bas, lit supplémentaire…"></textarea>
-      </div>
-      <button class="bouton" type="submit">Envoyer la demande</button>
-      <p class="note">Demande de disponibilité, pas une réservation ferme. La réception confirme.</p>
-      <div class="reponse" id="rep"></div>
-    </form>
-  </div>
-</section>
-
-<section id="acces">
-  <div class="tete">
-    <h2>Accès</h2>
-    <p>Bandalungwa, à quelques minutes du boulevard. Le nom de la rue exacte est communiqué à la confirmation.</p>
-  </div>
-</section>
-
-<footer><div>
-  <span>Hôtel Finesse · Bandalungwa, Kinshasa · +243 890 000 471</span>
-  <span>Maquette réalisée par <a href="https://wa.me/243977555768">Inspire by YuuStore</a></span>
-</div></footer>
-
+:root{--ac:#7A4B2A;--tac:#7A4B2A;--sur:#FFFFFF;--ink:#16130F;--mut:#5B544A;--bg:#FBF8F3;--car:#FFFFFF;--fil:#E4DDD0;--r:10px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font:400 16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;margin:0;font-weight:700}
+a{color:inherit}.sr{position:absolute;left:-9999px;top:0;min-height:44px;min-width:44px;padding:12px 16px;background:#fff;color:#000;z-index:99}.sr:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--fil)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.marque{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px}.marque b{font:700 18px/1.1 'Fraunces',serif}
+.logo{border-radius:8px;object-fit:cover}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:var(--r);background:var(--ac);color:var(--sur);font:600 16px/1 Inter,sans-serif;border:0;text-decoration:none;cursor:pointer}
+.btn.sec{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn:active{transform:translateY(1px)}
+.hero{padding:44px 0 36px}.hero .meta{color:var(--mut);margin:0 0 14px;font-size:15px;letter-spacing:.02em}
+.hero h1{font-size:clamp(30px,7vw,54px);max-width:16ch}.hero p.acc{font-size:18px;color:var(--mut);max-width:48ch;margin:16px 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.atouts{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.atouts li{padding:14px 16px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r);font-size:15px;border-left:4px solid var(--ac)}
+section{padding:36px 0;border-top:1px solid var(--fil)}section>.wrap>h2{font-size:clamp(24px,5vw,34px);margin-bottom:6px}
+.sous{color:var(--mut);margin:0 0 22px;max-width:58ch}.note-prix{font-size:14px;color:var(--mut);margin:-12px 0 20px;padding:8px 12px;border-left:3px solid var(--ac);background:var(--car)}
+.outil{display:grid;gap:22px}@media(min-width:860px){.outil{grid-template-columns:1.1fr .9fr;align-items:start}}
+.arts{list-style:none;margin:0;padding:0;border:1px solid var(--fil);border-radius:var(--r);background:var(--car);overflow:hidden}
+.art{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t p" "q q";gap:6px 14px;padding:14px 16px;border-bottom:1px solid var(--fil);align-items:center}
+.art:last-child{border-bottom:0}.art-t{grid-area:t;display:flex;flex-direction:column}.art-t strong{font-weight:600}.art-t span{color:var(--mut);font-size:14px}
+.art-p{grid-area:p;font-weight:600;white-space:nowrap}.qte{grid-area:q;display:flex;align-items:center;gap:6px;justify-self:start}
+@media(min-width:560px){.art{grid-template-columns:1fr auto auto;grid-template-areas:"t p q"}}
+.qte button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;font:600 22px/1 Inter;cursor:pointer;color:var(--ink)}
+.qte output{min-width:34px;text-align:center;font-weight:600;font-size:17px}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px;margin-top:12px;background:var(--car);border:1px solid var(--fil);border-radius:var(--r)}
+.total b{font:700 26px/1 'Fraunces',serif;color:var(--tac)}
+.radios{display:grid;gap:10px}.radio{display:grid;grid-template-columns:auto auto 1fr auto;gap:12px;align-items:center;padding:14px 16px;background:var(--car);border:1.5px solid var(--fil);border-radius:var(--r);cursor:pointer;min-height:56px}
+.radio:has(input:checked){border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
+.radio input{width:28px;height:28px;accent-color:var(--ac);margin:0}.vig{width:72px;height:72px;object-fit:cover;border-radius:8px;display:block}.radio:not(:has(.vig)){grid-template-columns:auto 1fr auto}.heroimg{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:14px;margin-top:26px;display:block}.radio em{display:block;font-style:normal;color:var(--mut);font-size:14px}.radio b{white-space:nowrap}
+form.fiche{background:var(--car);border:1px solid var(--fil);border-radius:14px;padding:20px;display:grid;gap:14px}
+form.fiche h3{font-size:22px}form.fiche label{display:grid;gap:6px;font-weight:500;font-size:15px}
+form.fiche input:not([type=checkbox]):not([type=radio]),form.fiche select{width:100%;min-height:48px;padding:10px 12px;border:1.5px solid #B9B0A0;border-radius:8px;font:400 16px/1.2 Inter;background:#fff;color:var(--ink)}
+.chk{display:flex!important;grid-template-columns:none!important;align-items:center;gap:12px;min-height:48px}.chk input{width:28px;height:28px;accent-color:var(--ac);margin:0}
+.err{color:#A3261B;font-size:14px;min-height:0;margin:0}
+.ok{background:#EAF5EE;border:1px solid #8CC5A0;color:#14502B;padding:14px;border-radius:8px;display:none}
+.ok.on{display:block}
+.apropos{display:grid;gap:8px;color:var(--mut)}
+footer{border-top:1px solid var(--fil);padding:26px 0 90px;color:var(--mut);font-size:14px}
+footer .ys{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:var(--ink);font-weight:600}
+.flot{position:fixed;left:12px;right:12px;bottom:12px;z-index:30}@media(min-width:860px){.flot{display:none}}
+.flot .btn{width:100%;box-shadow:0 6px 20px rgba(0,0,0,.22)}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<a class="sr" href="#outil">Aller à l'outil</a>
+<header class="top"><div class="wrap bar"><a class="marque" href="#" onclick="scrollTo({top:0});return false"><b>Hôtel Finesse</b></a>
+<a class="btn" href="#outil" data-action="aller-outil">Réserver</a></div></header>
+<main>
+<div class="wrap hero"><p class="meta">Hôtel · Bandalungwa</p>
+<h1>Un séjour simple et confortable.</h1><p class="acc">Choisissez vos dates et votre chambre: le total se calcule et la demande part sur WhatsApp.</p>
+<div class="cta"><a class="btn" href="#outil" data-action="aller-outil">Calculer et réserver votre séjour</a>
+<a class="btn sec" href="https://wa.me/243890000471?text=Bonjour,%20je%20vous%20écris%20depuis%20votre%20site." data-wa-direct>Écrire sur WhatsApp</a></div><ul class="atouts"><li>Chambres climatisées</li><li>Restaurant sur place</li><li>Accueil 24h/24</li></ul></div>
+<section id="outil"><div class="wrap"><h2>Calculer et réserver votre séjour</h2><p class="sous">Choisissez vos dates et la chambre: le total s&#x27;affiche, puis la demande part sur WhatsApp.</p><p class="note-prix">Prix indicatifs de démonstration, à confirmer avec l’établissement.</p>
+<div class="outil"><div><div class="radios"><label class="radio"><input type="radio" name="chambre" value="Chambre simple" data-prix="45" checked><span><strong>Chambre simple</strong><em>Climatisée, wifi</em></span><b>45 $ / nuit</b></label><label class="radio"><input type="radio" name="chambre" value="Chambre double" data-prix="60" ><span><strong>Chambre double</strong><em>Grand lit</em></span><b>60 $ / nuit</b></label><label class="radio"><input type="radio" name="chambre" value="Suite" data-prix="95" ><span><strong>Suite</strong><em>Salon séparé</em></span><b>95 $ / nuit</b></label></div><div class="total" aria-live="polite"><span id="nuits">Choisissez vos dates</span><b id="tot">0 $</b></div></div>
+<form class="fiche" data-outil="sejour" novalidate><h3>Vos informations</h3><label>Nom<input type="text" name="nom" autocomplete="name" required></label><label>Téléphone<input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label><label>Arrivée<input type="date" name="arrivee"  required></label><label>Départ<input type="date" name="depart"  required></label><label>Personnes<input type="number" inputmode="numeric" name="pers" min="1" max="10" value="2" required></label><p class="err" role="alert" id="err"></p>
+<button class="btn" type="submit">Demander cette réservation</button><a data-wa href="#" hidden>Ouvrir WhatsApp</a>
+<p class="ok" id="ok">Demande prête. Si WhatsApp ne s'ouvre pas, appuyez sur le bouton ci-dessous.</p></form></div></div></section>
+<section><div class="wrap apropos"><h2>Nous trouver</h2><p>Bandalungwa, Kinshasa</p><p class="meta">Tarifs d&#x27;exemple pour la démonstration, à valider avec l&#x27;établissement</p><p><a href="tel:+243890000471" style="font-weight:600">+243 890 000 471</a></p></div></section>
+</main>
+<footer><div class="wrap">© Hôtel Finesse · Maquette de démonstration<br><a class="ys" href="https://wa.me/243977555768">Inspire by YuuStore</a></div></footer>
+<div class="flot"><a class="btn" href="#outil" data-action="aller-outil">Calculer et réserver votre séjour</a></div>
 <script>
-  const f = document.getElementById('f');
-  f.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const nom = f.nom.value.trim(), tel = f.tel.value.trim();
-    const rep = document.getElementById('rep');
-    if (nom.length < 2 || tel.replace(/\D/g, '').length < 8) {
-      rep.className = 'reponse on';
-      rep.innerHTML = '<strong>Nom ou numéro incomplet.</strong> La réception ne pourra pas rappeler.';
-      return;
-    }
-    if (f.arrivee.value && f.depart.value && f.depart.value <= f.arrivee.value) {
-      rep.className = 'reponse on';
-      rep.innerHTML = '<strong>La date de départ devrait suivre l\'arrivée.</strong>';
-      return;
-    }
-    const t = 'Demande de réservation Hôtel Finesse%0A'
-      + 'Nom : ' + encodeURIComponent(nom) + '%0A'
-      + 'Téléphone : ' + encodeURIComponent(tel) + '%0A'
-      + 'Du ' + encodeURIComponent(f.arrivee.value) + ' au ' + encodeURIComponent(f.depart.value) + '%0A'
-      + 'Chambre : ' + encodeURIComponent(f.chambre.value) + '%0A'
-      + 'Personnes : ' + encodeURIComponent(f.personnes.value) + '%0A'
-      + 'Demande : ' + encodeURIComponent(f.demande.value || '-');
-    rep.className = 'reponse on';
-    rep.innerHTML = '<strong>Demande prête.</strong><br>Sur la version en ligne, elle entre directement '
-      + 'dans le planning de la réception. Dans cette maquette, elle part par WhatsApp.<br><br>'
-      + '<a class="bouton" target="_blank" rel="noopener" href="https://wa.me/243890000471?text=' + t + '">Envoyer à la réception</a>';
-  });
-</script>
-</body>
-</html>
+(function(){
+ var TEL="243890000471",ENTETE="Demande de réservation",NOM="Hôtel Finesse",KIND="sejour",PANIER=false;
+ var form=document.querySelector('form.fiche'),err=document.getElementById('err'),ok=document.getElementById('ok'),tot=document.getElementById('tot'),lien=form.querySelector('a[data-wa]');
+ var fmt=function(n){return (Math.round(n*100)/100).toLocaleString('fr-FR')+' $'};
+ // --- panier ---
+ var arts=[].slice.call(document.querySelectorAll('.art[data-id]'));
+ function total(){var t=0;arts.forEach(function(a){t+=(+a.dataset.prix)*(+a.querySelector('output').textContent)});if(tot)tot.textContent=fmt(t);return t}
+ arts.forEach(function(a){a.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){var o=a.querySelector('output'),v=Math.max(0,Math.min(20,(+o.textContent)+(+b.dataset.d)));o.textContent=v;total()})})});
+ // --- séjour / devis ---
+ function recalc(){
+  var r=form.ownerDocument.querySelector('.radio input:checked');if(!r||!tot)return 0;var p=+r.dataset.prix||0;
+  if(KIND==='sejour'){var a=form.elements.arrivee.value,d=form.elements.depart.value;if(a&&d){var n=Math.round((new Date(d)-new Date(a))/864e5);if(n>0){document.getElementById('nuits').textContent=n+' nuit'+(n>1?'s':'');tot.textContent=fmt(n*p);return n*p}document.getElementById('nuits').textContent='Le départ doit suivre l\'arrivée';tot.textContent='0 $'}return 0}
+  if(KIND==='devis'){var inv=+form.elements.invites.value||0;document.getElementById('nuits').textContent='Estimation pour '+inv+' invités';tot.textContent=fmt(inv*p);return inv*p}return 0}
+ document.querySelectorAll('.radio input,form.fiche input').forEach(function(i){i.addEventListener('input',recalc);i.addEventListener('change',recalc)});recalc();
+ var auj=new Date().toISOString().slice(0,10);[].forEach.call(form.querySelectorAll('input[type=date]'),function(d){if(d.name==='naissance')d.max=auj;else d.min=auj});
+ // --- envoi: message structuré ---
+ form.addEventListener('submit',function(ev){ev.preventDefault();err.textContent='';
+  var manque=[].filter.call(form.querySelectorAll('[required]'),function(c){return !String(c.value).trim()});
+  if(manque.length){err.textContent='Merci de remplir : '+manque.map(function(c){return (c.closest('label')||{textContent:c.name}).childNodes[0].textContent.trim()}).join(', ');manque[0].focus();return}
+  if(KIND==='sejour'){var A=form.elements.arrivee.value,D=form.elements.depart.value;if(A&&D&&new Date(D)<=new Date(A)){err.textContent='Le départ doit être après l\'arrivée.';form.elements.depart.focus();return}}
+  var horsPlage=[].filter.call(form.querySelectorAll('input[type=date]'),function(d){return d.value&&((d.min&&d.value<d.min)||(d.max&&d.value>d.max))});
+  if(horsPlage.length){err.textContent=horsPlage[0].name==='naissance'?'La date de naissance ne peut pas être dans le futur.':'Choisissez une date à partir d\'aujourd\'hui.';horsPlage[0].focus();return}
+  var tel=form.elements.tel;if(tel&&!/^\+?[0-9 ]{9,15}$/.test(tel.value.trim())){err.textContent='Numéro de téléphone invalide.';tel.focus();return}
+  var L=['*'+ENTETE+'* ('+NOM+')'];
+  if(PANIER){var n=0;arts.forEach(function(a){var q=+a.querySelector('output').textContent;if(q){L.push('• '+q+' x '+a.dataset.nom+(+a.dataset.prix?' ('+fmt(q*a.dataset.prix)+')':''));n++}});
+   if(!n){err.textContent='Ajoutez au moins un article avec le bouton +.';return}if(+total())L.push('Total estimé : '+fmt(total()))}
+  var rd=document.querySelector('.radio input:checked');if(rd)L.push((KIND==='sejour'?'Chambre':'Formule')+' : '+rd.value);
+  if((KIND==='sejour'||KIND==='devis')&&tot)L.push('Estimation : '+tot.textContent);
+  [].forEach.call(form.elements,function(c){if(!c.name||c.type==='radio'||c.type==='submit'||c.type==='button')return;var v=c.type==='checkbox'?(c.checked?'Oui':''):String(c.value).trim();if(!v)return;var lb=c.closest('label'),nom=c.name;if(lb){var sp=lb.querySelector('span');nom=(sp?sp.textContent:lb.childNodes[0].textContent).trim()||c.name}L.push(nom+' : '+v)});
+  var url='https://wa.me/'+TEL+'?text='+encodeURIComponent(L.join('\n'));
+  lien.href=url;lien.hidden=false;lien.className='btn';lien.textContent='Ouvrir WhatsApp avec ma demande';ok.classList.add('on');
+  try{window.open(url,'_blank','noopener')}catch(x){}
+ });
+ [].forEach.call(document.querySelectorAll('[data-action=aller-outil]'),function(a){a.addEventListener('click',function(){setTimeout(function(){var f=form.querySelector('input,select');if(f&&innerWidth>860)f.focus()},400)})});
+})();
+</script></body></html>
