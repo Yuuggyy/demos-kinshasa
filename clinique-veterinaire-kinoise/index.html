@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinique Vétérinaire Kinoise — Ngaliema, Kinshasa</title>
+<meta name="description" content="Clinique vétérinaire à Kinsuka Mimosa, Ngaliema. Consultations, chirurgie, laboratoire, imagerie, dentisterie, toilettage et pension. Garde 24h/24.">
+<meta name="theme-color" content="#F7F5F0">
+<style>
+  :root{
+    --fond:#F7F5F0;
+    --papier:#FFFDF8;
+    --encre:#1B2420;
+    --gris:#6C736C;
+    --trait:#DDD8CC;
+    --vert:#2F5D4A;
+    --vert-clair:#E7EDE7;
+    --terre:#B4603A;
+    --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--fond);color:var(--encre);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
+  h1,h2,h3{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:400;letter-spacing:-.02em;margin:0}
+  .surtitre{
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gris);
+    display:flex;align-items:center;gap:12px;margin:0 0 18px;
+  }
+  .surtitre::before{content:"";width:26px;height:1px;background:var(--trait);display:inline-block}
+  /* ── bandeau ── */
+  .bandeau{border-bottom:1px solid var(--trait);background:var(--papier)}
+  .bandeau .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:16px;padding-bottom:16px}
+  .marque{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .marque b{font-family:Georgia,serif;font-weight:400;font-size:19px;letter-spacing:-.01em}
+  .marque span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris)}
+  .garde{
+    display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.04em;
+    border:1px solid var(--vert);color:var(--vert);border-radius:100px;padding:6px 14px;white-space:nowrap;
+  }
+  .point{width:6px;height:6px;border-radius:50%;background:var(--vert);display:inline-block}
+  /* ── hero ── */
+  .hero{padding:74px 0 66px}
+  .hero .grille{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:start}
+  h1{font-size:clamp(38px,5.4vw,60px);line-height:1.06;margin-bottom:22px}
+  h1 em{font-style:italic;color:var(--vert)}
+  .chapeau{font-size:18px;color:#3C463F;max-width:46ch;margin:0 0 32px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .bouton{
+    display:inline-flex;align-items:center;gap:10px;border-radius:2px;
+    padding:15px 24px;font-size:14.5px;letter-spacing:.02em;border:1px solid transparent;
+    transition:transform .18s ease, background .18s ease;
+  }
+  .bouton:hover{transform:translateY(-1px)}
+  .plein{background:var(--vert);color:#F7F5F0}
+  .plein:hover{background:#264C3C}
+  .vide{border-color:var(--trait);background:var(--papier);color:var(--encre)}
+  .carte{
+    background:var(--papier);border:1px solid var(--trait);padding:28px 26px 24px;
+  }
+  .carte h3{font-size:15px;letter-spacing:.02em;margin-bottom:16px;font-family:inherit;font-weight:600}
+  .ligne{display:flex;justify-content:space-between;gap:16px;font-size:14px;padding:7px 0;border-bottom:1px dashed var(--trait)}
+  .ligne:last-of-type{border-bottom:0}
+  .ligne span:first-child{color:var(--gris)}
+  .adresse{font-size:13.5px;color:var(--gris);line-height:1.55;margin:18px 0 0;padding-top:16px;border-top:1px solid var(--trait)}
+  /* ── urgence ── */
+  .urgence{background:var(--vert);color:#F1EFE8;padding:44px 0}
+  .urgence .wrap{display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap}
+  .urgence h2{font-size:clamp(22px,2.6vw,29px);line-height:1.25;max-width:24ch}
+  .urgence p{margin:10px 0 0;font-size:14px;color:#CBD8CE;max-width:38ch}
+  .nums{display:flex;flex-direction:column;gap:10px;text-align:right}
+  .nums a{font-size:19px;font-family:Georgia,serif;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px}
+  .nums a:hover{border-color:#fff}
+  .nums small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#A9C0B1;margin-bottom:6px}
+  /* ── sections ── */
+  section.bloc{padding:82px 0}
+  .bloc .entete{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:44px;flex-wrap:wrap}
+  h2.titre{font-size:clamp(28px,3.6vw,38px);line-height:1.15;max-width:22ch}
+  .entete p{font-size:15px;color:var(--gris);max-width:34ch;margin:0}
+  /* services */
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--trait);border:1px solid var(--trait)}
+  .service{background:var(--papier);padding:26px 24px 30px}
+  .service b{display:block;font-family:Georgia,serif;font-weight:400;font-size:12px;color:var(--terre);letter-spacing:.1em;margin-bottom:12px}
+  .service h3{font-size:19px;margin-bottom:8px}
+  .service p{margin:0;font-size:13.5px;color:var(--gris);line-height:1.55}
+  /* visite */
+  .visite{background:var(--vert-clair);border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+  .etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:38px;counter-reset:pas}
+  .etape{position:relative;padding-top:20px;border-top:1px solid #C9D5CB}
+  .etape h3{font-size:17px;margin-bottom:7px}
+  .etape p{margin:0;font-size:13.5px;color:#4E5A52;line-height:1.6}
+  .etape::before{
+    counter-increment:pas;content:counter(pas,decimal-leading-zero);
+    position:absolute;top:-11px;right:0;background:var(--vert-clair);padding-left:8px;
+    font-family:Georgia,serif;font-size:12px;color:var(--vert);letter-spacing:.08em;
+  }
+  /* equipe + rdv */
+  .duo{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+  .portrait{border:1px solid var(--trait);background:var(--papier);padding:30px 28px}
+  .portrait .initiales{
+    width:64px;height:64px;border-radius:50%;background:var(--vert-clair);color:var(--vert);
+    display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-size:22px;margin-bottom:18px;
+  }
+  .portrait h3{font-size:20px;margin-bottom:4px}
+  .portrait .role{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:14px}
+  .portrait p{font-size:13.5px;color:#4E5A52;margin:0}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .champ{display:flex;flex-direction:column;gap:6px}
+  .champ.large{grid-column:1 / -1}
+  label{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--gris)}
+  input,select,textarea{
+    font:inherit;font-size:14.5px;color:var(--encre);background:var(--papier);
+    border:1px solid var(--trait);border-radius:2px;padding:12px 13px;width:100%;
+  }
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--vert);box-shadow:0 0 0 3px rgba(47,93,74,.09)}
+  textarea{resize:vertical;min-height:88px}
+  .envoi{grid-column:1 / -1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px}
+  .envoi small{font-size:12px;color:var(--gris);max-width:34ch;line-height:1.5}
+  button{
+    font:inherit;font-size:14.5px;cursor:pointer;background:var(--vert);color:#F7F5F0;
+    border:0;border-radius:2px;padding:15px 26px;letter-spacing:.02em;
+  }
+  button:hover{background:#264C3C}
+  /* infos */
+  .infos{border-top:1px solid var(--trait);padding:56px 0 64px;background:var(--papier)}
+  .infos .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
+  .infos h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gris);margin:0 0 10px;font-weight:600}
+  .infos p,.infos a{font-size:14px;line-height:1.6;margin:0}
+  .infos a{border-bottom:1px solid var(--trait)}
+  footer{border-top:1px solid var(--trait);background:var(--fond)}
+  .pied{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:26px 0 34px;font-size:12.5px;color:var(--gris)}
+  .pied a{border-bottom:1px solid var(--trait);padding-bottom:1px}
+  .pied a:hover{color:var(--vert);border-color:var(--vert)}
+  @media (max-width:900px){
+    .hero{padding:52px 0 48px}
+    .hero .grille,.duo{grid-template-columns:1fr;gap:38px}
+    .services{grid-template-columns:1fr 1fr}
+    .etapes{grid-template-columns:1fr;gap:30px}
+    .infos .grille{grid-template-columns:1fr 1fr;gap:26px}
+    .nums{text-align:left}
+    section.bloc{padding:62px 0}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .wrap{padding:0 20px}
+    .bandeau .wrap{flex-direction:column;align-items:flex-start;gap:12px}
+    .services{grid-template-columns:1fr}
+    form{grid-template-columns:1fr}
+    .bouton,button{width:100%;justify-content:center}
+    .actions{flex-direction:column}
+    .infos .grille{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="bandeau">
+  <div class="wrap">
+    <div class="marque"><b>Clinique Vétérinaire Kinoise</b><span>Ngaliema · Kinshasa</span></div>
+    <span class="garde"><i class="point"></i>Garde 24h/24 · 7j/7</span>
+  </div>
+</div>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap grille">
+      <div>
+        <p class="surtitre">Kinsuka Mimosa, Ngaliema</p>
+        <h1>La santé de vos animaux, <em>sans détour</em>.</h1>
+        <p class="chapeau">Consultation, chirurgie, analyses, imagerie, dentisterie, toilettage et pension. Une équipe qui suit votre animal d’un bout à l’autre de sa vie, du premier vaccin aux documents de voyage.</p>
+        <div class="actions">
+          <a class="bouton plein" href="#rendez-vous">Demander un rendez-vous</a>
+          <a class="bouton vide" href="tel:+243818128793">Appeler la clinique</a>
+        </div>
+      </div>
+      <aside class="carte">
+        <h3>Horaires d’ouverture</h3>
+        <div class="ligne"><span>Lundi au vendredi</span><span>8h30 – 17h00</span></div>
+        <div class="ligne"><span>Samedi</span><span>9h00 – 15h00</span></div>
+        <div class="ligne"><span>Dimanche</span><span>10h00 – 12h00</span></div>
+        <div class="ligne"><span>Service de garde</span><span>24h/24</span></div>
+        <p class="adresse">4 bis, avenue du Tourisme<br>Kinsuka Mimosa, Ngaliema<br>Kinshasa, RDC</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="urgence">
+    <div class="wrap">
+      <div>
+        <h2>Une urgence la nuit ou le dimanche ?</h2>
+        <p>La garde répond à toute heure. Appelez avant de vous déplacer, l’équipe vous dit quoi faire en attendant.</p>
+      </div>
+      <div class="nums">
+        <div>
+          <small>Urgences 24h/24</small>
+          <a href="tel:+243818128793">+243 818 128 793</a>
+        </div>
+        <div style="margin-top:14px">
+          <small>Second numéro</small>
+          <a href="tel:+243823512488">+243 823 512 488</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc" id="services">
+    <div class="wrap">
+      <div class="entete">
+        <div>
+          <p class="surtitre">Nos services</p>
+          <h2 class="titre">Tout ce dont votre animal a besoin, au même endroit.</h2>
+        </div>
+        <p>Sept services réunis sur place, pour éviter de courir d’un cabinet à l’autre.</p>
+      </div>
+      <div class="services">
+        <div class="service"><b>01</b><h3>Consultation</h3><p>Examen général, suivi, vaccination et prévention adaptés à l’âge et au mode de vie.</p></div>
+        <div class="service"><b>02</b><h3>Chirurgie</h3><p>Interventions programmées et urgences, avec surveillance pendant le réveil.</p></div>
+        <div class="service"><b>03</b><h3>Laboratoire</h3><p>Analyses sanguines et examens courants pour un diagnostic rapide.</p></div>
+        <div class="service"><b>04</b><h3>Imagerie médicale</h3><p>Radiographie et échographie pour voir ce que l’examen seul ne montre pas.</p></div>
+        <div class="service"><b>05</b><h3>Dentisterie</h3><p>Détartrage et soins bucco-dentaires, souvent négligés chez le chien et le chat.</p></div>
+        <div class="service"><b>06</b><h3>Hygiène et toilettage</h3><p>Bain, coupe et entretien du pelage, dans le calme du cabinet.</p></div>
+        <div class="service"><b>07</b><h3>Hospitalisation et pension</h3><p>Place en hospitalisation surveillée, ou pension pendant vos déplacements.</p></div>
+        <div class="service" style="background:var(--vert-clair)"><b>+</b><h3>Documents de voyage</h3><p>Certificats sanitaires et formalités pour voyager avec votre animal.</p></div>
+        <div class="service" style="background:var(--vert-clair)"><b>+</b><h3>Téléconsultation</h3><p>Un premier avis à distance quand le déplacement n’est pas possible.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc visite">
+    <div class="wrap">
+      <div class="entete">
+        <div>
+          <p class="surtitre">Avant de venir</p>
+          <h2 class="titre">Trois minutes qui font gagner du temps.</h2>
+        </div>
+      </div>
+      <div class="etapes">
+        <div class="etape"><h3>Le carnet</h3><p>Apportez le carnet de vaccination et les ordonnances en cours. C’est la moitié du dossier.</p></div>
+        <div class="etape"><h3>Le contexte</h3><p>Notez depuis quand les symptômes ont commencé, ce que l’animal mange et ce qui a changé chez vous.</p></div>
+        <div class="etape"><h3>Le transport</h3><p>Prévenez-nous si votre animal supporte mal la caisse ou la voiture : on adapte l’accueil.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc" id="rendez-vous">
+    <div class="wrap duo">
+      <div class="portrait">
+        <div class="initiales">PV</div>
+        <h3>Dr Pierre Verhaeghe</h3>
+        <p class="role">Vétérinaire</p>
+        <p>Il accueille les propriétaires avec l’équipe de la clinique, à Kinsuka Mimosa. Chaque consultation commence par une question simple : comment vit votre animal au quotidien ?</p>
+      </div>
+      <div>
+        <p class="surtitre">Rendez-vous</p>
+        <h2 class="titre" style="margin-bottom:14px">Demandez un créneau.</h2>
+        <p style="font-size:15px;color:var(--gris);margin:0 0 26px;max-width:44ch">Remplissez ce formulaire : votre demande part directement sur le WhatsApp de la clinique, qui vous confirme l’heure.</p>
+        <form id="rdv">
+          <div class="champ"><label for="nom">Votre nom</label><input id="nom" name="nom" required placeholder="Nom et prénom"></div>
+          <div class="champ"><label for="tel">Téléphone</label><input id="tel" name="tel" required inputmode="tel" placeholder="+243 …"></div>
+          <div class="champ"><label for="animal">Animal</label><input id="animal" name="animal" placeholder="Chien, chat, perroquet…"></div>
+          <div class="champ">
+            <label for="motif">Motif</label>
+            <select id="motif" name="motif">
+              <option>Consultation / soins</option>
+              <option>Vaccination / prévention</option>
+              <option>Chirurgie</option>
+              <option>Analyses / examens</option>
+              <option>Dentisterie</option>
+              <option>Toilettage / pension</option>
+              <option>Documents de voyage</option>
+              <option>Urgence</option>
+            </select>
+          </div>
+          <div class="champ large"><label for="quand">Jour souhaité</label><input id="quand" name="quand" type="date"></div>
+          <div class="champ large"><label for="note">Précisions</label><textarea id="note" name="note" placeholder="Depuis quand, symptômes, traitements en cours…"></textarea></div>
+          <div class="envoi">
+            <button type="submit">Envoyer sur WhatsApp</button>
+            <small>La demande n’est pas un rendez-vous confirmé : la clinique vous rappelle pour valider l’heure.</small>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="infos">
+    <div class="wrap grille">
+      <div>
+        <h4>Adresse</h4>
+        <p>4 bis, avenue du Tourisme<br>Kinsuka Mimosa, Ngaliema<br>Kinshasa, RDC</p>
+      </div>
+      <div>
+        <h4>Horaires</h4>
+        <p>Lun – ven : 8h30 – 17h00<br>Sam : 9h00 – 15h00<br>Dim : 10h00 – 12h00</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+243818128793">+243 818 128 793</a><br><a href="tel:+243823512488">+243 823 512 488</a><br><a href="mailto:info@clinvetkin.com">info@clinvetkin.com</a></p>
+      </div>
+      <div>
+        <h4>Urgences</h4>
+        <p>Garde 24h/24, 7j/7.<br>Appelez avant de vous déplacer.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap pied">
+    <span>Clinique Vétérinaire Kinoise · Ngaliema, Kinshasa</span>
+    <a href="https://wa.me/243977555768" target="_blank" rel="noopener">Inspire by YuuStore</a>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('rdv').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (id) { return (document.getElementById(id).value || '').trim(); };
+    var texte = "Bonjour, je souhaite un rendez-vous à la Clinique Vétérinaire Kinoise.\n"
+      + "Nom : " + v('nom') + "\n"
+      + "Téléphone : " + v('tel') + "\n"
+      + "Animal : " + (v('animal') || 'non précisé') + "\n"
+      + "Motif : " + v('motif') + "\n"
+      + "Jour souhaité : " + (v('quand') || 'à convenir') + "\n"
+      + (v('note') ? "Précisions : " + v('note') + "\n" : "")
+      + "Merci.";
+    window.open('https://wa.me/243818128793?text=' + encodeURIComponent(texte), '_blank');
+  });
+</script>
+
+</body>
+</html>
